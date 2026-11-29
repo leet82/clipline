@@ -5699,5 +5699,44 @@
    "transcribe": 5.9,
    "claude": 4.9
   }
+ },
+ {
+  "id": "UnsightlyFrozenMosquitoDerp-i8Xbg6zhJ3ShkWlI",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "?",
+  "views": 331,
+  "created_at": "2026-11-28T00:23:54Z",
+  "duration": 48.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/UnsightlyFrozenMosquitoDerp-i8Xbg6zhJ3ShkWlI",
+  "added_at": "2026-11-29T01:15:43Z",
+  "stored": false,
+  "transcript": "He's losing it, dude, and I feel like you might surpass him. Like, hold on, hold on, I feel like Ron, I feel like Ron may surpass him. You may surpass him if he just, if you just get in the gym. I got the face. Thank you, bro. Hey, hi, happy, uh, how's it going Friday? And if you need anything, you know, whoa, whoa, whoa, whoa, whoa. That was a bit racist. Whoa, what's going on? How was that? Jesus, Jason said that you're not the same chick. I didn't like that. Crazy as fuck. Yo, cuz you, cuz yo",
+  "score": 3,
+  "reason": "Phone-call bit with no clear payoff; it needs more than 5s of context and the racially tinged remarks make it risky to cut out of context.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none clear: confused phone call with a 'racist' remark and a 'happy black Friday' mix-up, no single landing beat",
+  "title": "?",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "CONTEXT: needs more than 5s of setup; the phone call and giveaway are not explained in the transcript",
+   "COMPLIANCE: racial remarks ('racist', 'black Friday' joke) could be read as hateful or out-of-context; review before any use",
+   "Game is Just Chatting, so no game hashtag fits; streamer hashtag only if reconsidered",
+   "Transcript only; the video may show the caller or a prank that would change the read"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.5,
+   "transcribe": 8.2,
+   "claude": 4.6
+  }
  }
 ]
