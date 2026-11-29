@@ -5738,5 +5738,48 @@
    "transcribe": 8.2,
    "claude": 4.6
   }
+ },
+ {
+  "id": "RefinedOilyLadiesAllenHuhu-rLDC4bUPcTWR_gWm",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "guy comes in kai house 😭",
+  "views": 301,
+  "created_at": "2026-11-28T01:49:49Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/RefinedOilyLadiesAllenHuhu-rLDC4bUPcTWR_gWm",
+  "added_at": "2026-11-29T13:24:44Z",
+  "stored": false,
+  "transcript": "and send it bro, is this somebody on my door? Yo!",
+  "score": 4,
+  "reason": "Transcript shows no clear payoff: the only reaction is a bare 'Yo!' at 23.4s, and the door-intruder setup needs more than 5s of context to make sense.",
+  "hook": "Someone just walked into Kai's house",
+  "archetype": "stakes-first",
+  "payoff": "Unclear. Only a bare 'Yo!' is transcribed at 23.4s, so the visual payoff cannot be confirmed from the transcript.",
+  "title": "KaiCenat stream: someone at the door (Just Chatting)",
+  "caption": "Someone walks into Kai's house mid-stream. Would you have opened the door? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting",
+   "#Twitch"
+  ],
+  "risks": [
+   "Only a transcript was reviewed; the visual content of the intrusion is unknown and may need checking before any cut is made.",
+   "Possible unsafe or staged intrusion at a streamer's home; verify it is not real trespass or a safety issue before posting.",
+   "No clear payoff in the transcript; the 'Yo!' at 23.4s may be a weak beat.",
+   "Unverified claim in the Twitch title that a 'guy comes in' the house."
+  ],
+  "cut": [
+   0.0,
+   25.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 1.6,
+   "claude": 5.1
+  }
  }
 ]
