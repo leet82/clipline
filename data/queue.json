@@ -5781,5 +5781,84 @@
    "transcribe": 1.6,
    "claude": 5.1
   }
+ },
+ {
+  "id": "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kai reacts to Emily as a Tone ambassador",
+  "views": 2192,
+  "created_at": "2026-12-01T01:27:23Z",
+  "duration": 20.4,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
+  "added_at": "2026-12-01T22:39:31Z",
+  "stored": false,
+  "transcript": "W tone ambassador We might make Emily an ambassador. I would love to be a bastard. I would love to be a bastard. I would love to be a bastard. Ready when you are Okay, we have tone island breeze here. Let's give it a sniff. Oh wait",
+  "score": 4,
+  "reason": "No clear payoff: it's a sponsor-style ambassador/product bit that cuts off at 'Oh wait' and needs more than 5s of context.",
+  "hook": "Kai's Tone ambassador bit goes sideways",
+  "archetype": "cold weirdness",
+  "payoff": "Unresolved: the streamer cuts off at 'Oh wait' with no reveal or reaction landing.",
+  "title": "KaiCenat reacts to Emily as Tone ambassador",
+  "caption": "Kai wants Emily as a Tone ambassador, then 'Oh wait'... what happened next? Drop your take 👇 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "No clear payoff in the transcript; the moment may be a sponsored product segment (check for ad disclosure or brand rules)",
+   "Repeated 'bastard' line may read as profanity or be taken out of context",
+   "Cannot see video; the reaction after 'Oh wait' may carry the payoff, so re-check the full VOD before publishing"
+  ],
+  "cut": [
+   3.7,
+   20.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.5,
+   "transcribe": 3.3,
+   "claude": 6.0
+  }
+ },
+ {
+  "id": "HorribleGrotesqueZebraKappa-YHvNVtFYgmzIK9WR",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "fireee",
+  "views": 443,
+  "created_at": "2026-12-01T01:20:23Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/HorribleGrotesqueZebraKappa-YHvNVtFYgmzIK9WR",
+  "added_at": "2026-12-01T22:39:42Z",
+  "stored": false,
+  "transcript": "Yo, I might smack the shit out of Asian instead. I might smack Asian instead. But okay, listen, okay, listen. Look at the hairline. It's very crispy right now. There's no way I jump in the pool. And I apologize, but I give you a freestyle. Time for link to the got the red on. Matter of fact, I'ma get my fucking red on. Hold on, coming in the fucking reddit. Matter of fact, let me get the fucking shredded. Got the gym in the backpack, looking like a reddit. Hold on, okay.",
+  "score": 3,
+  "reason": "No clear payoff or context in the 30s, and the opening line 'smack Asian' is an ethnic-targeted phrase that risks a hateful-moment flag.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from transcript",
+  "title": "fireee",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Opening line 'smack the shit out of Asian' may read as hateful or violent toward an ethnic group; needs human review even if context is benign",
+   "Transcript is fragmented and unclear; no visible payoff, the rest is hairline and gym banter needing context over 5s",
+   "Just Chatting content with no clear game moment; cannot verify from transcript alone"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 4.2,
+   "claude": 3.7
+  }
  }
 ]
