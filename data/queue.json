@@ -6016,5 +6016,48 @@
    "transcribe": 1.2,
    "claude": 3.9
   }
+ },
+ {
+  "id": "KathishStupidSkunkBuddhaBar-LthnbV3ZeegM09t9",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Grand Theft Auto VI",
+  "twitch_title": "Kai plane escape",
+  "views": 316,
+  "created_at": "2026-12-03T17:50:31Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/KathishStupidSkunkBuddhaBar-LthnbV3ZeegM09t9",
+  "added_at": "2026-12-04T23:16:14Z",
+  "stored": false,
+  "transcript": "Come on They don't see me How is it? Don't die. Don't die. Don't die, bro. If you die, you start over. I know that. Don't die. Alright, gotta check it out. Gotta check it out.",
+  "score": 3,
+  "reason": "Transcript shows no clear payoff: long silent stretches, fragmentary lines, and the moment needs more context than 5s to make sense.",
+  "hook": "Kai's plane escape almost goes wrong",
+  "archetype": "mid-action",
+  "payoff": "Streamer warns 'If you die, you start over' during a plane escape, with no visible outcome in the transcript.",
+  "title": "KaiCenat plane escape in GTA 6 (no spoilers)",
+  "caption": "Would you risk the plane escape or play it safe? Tell me your call 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#GTA6",
+   "#GTAVI"
+  ],
+  "risks": [
+   "Transcript is sparse, so the visual payoff is unknown; judged from audio only",
+   "Possible danger or violence during the escape: check first 7s if kills or crashes are shown",
+   "Mission or story content may be involved: confirm no story reveals",
+   "Clip is 60s but the transcript shows little escalation or change"
+  ],
+  "cut": [
+   48.7,
+   55.1
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 2.3,
+   "transcribe": 7.9,
+   "claude": 5.1
+  }
  }
 ]
