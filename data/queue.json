@@ -6180,5 +6180,45 @@
    "transcribe": 3.5,
    "claude": 5.9
   }
+ },
+ {
+  "id": "AdventurousMuddyPoxMcaT-VmOktWb-8uBgzInL",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Grand Theft Auto VI",
+  "twitch_title": "3",
+  "views": 493,
+  "created_at": "2026-12-05T01:45:04Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/AdventurousMuddyPoxMcaT-VmOktWb-8uBgzInL",
+  "added_at": "2026-12-06T22:47:34Z",
+  "stored": false,
+  "transcript": "in the front now, get things warmed up. Oh, baby. Don't you fucking do it. Mm, mm, mm. Back to nothing. Get out of there. Jake? Jake? Jason, mother fucking do fuck. I know you can't be. Q Samantha. It's my turn. Mr. Hans. And you're on me. Hey, that's my watch.",
+  "score": 3,
+  "reason": "Fragmented transcript with no clear payoff or readable context; it may be a story mission involving Jason, so it risks spoiler content and cannot support a hook.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Unclear; the closest candidate is the 'Hey, that's my watch' line at 25s, which lacks setup and may be scripted story dialogue.",
+  "title": "3",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is fragmented, so the moment cannot be verified from speech alone.",
+   "Possible GTA VI story mission or character content (Jason, Jake, Samantha, Mr. Hans): spoiler risk.",
+   "Profanity and shouting, possibly graphic violence ('Get out of there'); if violence is visible, add VIOLENCE: check first 7s.",
+   "Possible licensed radio music or audio not captured in transcript; add MUSIC: mute/replace radio if audible.",
+   "Needs review of the video before any reconsideration; the transcript alone is insufficient to judge the moment."
+  ],
+  "cut": [
+   20.4,
+   27.3
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.6,
+   "transcribe": 4.6,
+   "claude": 5.3
+  }
  }
 ]
