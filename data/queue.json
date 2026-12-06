@@ -6059,5 +6059,85 @@
    "transcribe": 7.9,
    "claude": 5.1
   }
+ },
+ {
+  "id": "DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Fortnite",
+  "twitch_title": "HES SO CONFUSED LMAOOOOO",
+  "views": 2037,
+  "created_at": "2026-12-05T19:30:28Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5",
+  "added_at": "2026-12-06T01:41:48Z",
+  "stored": false,
+  "transcript": "That's his call on me. Hello? Hey yo, watch your mouth when you talk about me, okay? I'm big dog, you little plump nigga. Yo, why do you just press me like that?",
+  "score": 2,
+  "reason": "Slur-centred moment: the line that carries the clip uses a racial slur, so it breaks the hateful/slur-centred rule.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Streamer insults the caller with a racial slur ('you little plump nigga'), which is the only beat.",
+  "title": "HES SO CONFUSED LMAOOOOO",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Slur in the payoff line; not publishable as-is on TikTok or YouTube.",
+   "Clip is a phone-call prank with no visible gameplay context in the transcript, so unclear without video.",
+   "Transcript gap from 6.3s to 18.6s; the 'press me' line may depend on unseen action."
+  ],
+  "cut": [
+   0.0,
+   8.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.2,
+   "transcribe": 1.9,
+   "claude": 4.3
+  }
+ },
+ {
+  "id": "RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Fortnite",
+  "twitch_title": "random",
+  "views": 535,
+  "created_at": "2026-12-05T19:08:56Z",
+  "duration": 49,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS",
+  "added_at": "2026-12-06T01:41:55Z",
+  "stored": false,
+  "transcript": "I just like son. Hey. I just want you to know, we're out of time. Who's in my heart? You want? I'm K -S -N -A -T -S -O -L -O -B. K -S -N -A -T -S -O -L -B. He's where you've been hiding. Oh, god! God! Can you hear me? Yeah, I can hear you.",
+  "score": 3,
+  "reason": "No clear payoff or readable beat: the transcript is fragmented, mostly spelled-out letters and filler, and needs more context than 5s to make sense.",
+  "hook": "KaiCenat's chaotic Fortnite moment",
+  "archetype": "reaction-first",
+  "payoff": "Unclear: a loud 'Oh, god! God!' exclamation followed by 'Can you hear me?' with no visible stakes or punchline in the transcript.",
+  "title": "KaiCenat Fortnite chaos moment",
+  "caption": "Did KaiCenat just lose it mid-Fortnite? Tell me what you think happened 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#Fortnite"
+  ],
+  "risks": [
+   "Transcript is too fragmented to confirm what happens on screen; judged from text only",
+   "Title is 'random' and no campaign brief given; cannot verify the moment is self-contained",
+   "Content may depend on chat or context not present in the clip",
+   "Clip is a poor fit for a one-beat cut; would need a different source moment"
+  ],
+  "cut": [
+   33.1,
+   38.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 2.1,
+   "transcribe": 4.0,
+   "claude": 4.2
+  }
  }
 ]
