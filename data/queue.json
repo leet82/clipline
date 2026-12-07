@@ -6220,5 +6220,46 @@
    "transcribe": 4.6,
    "claude": 5.3
   }
+ },
+ {
+  "id": "SmoothDeafAardvarkMau5-jN12aWSwkRusHlIR",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kai Cenat reacts to the FORTNITE INFINTE ROYALE TRAILER!!!",
+  "views": 382,
+  "created_at": "2026-12-05T18:50:06Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/SmoothDeafAardvarkMau5-jN12aWSwkRusHlIR",
+  "added_at": "2026-12-07T08:10:26Z",
+  "stored": false,
+  "transcript": "It puts you into a whole existing lobby already one in that game It transfers you to a whole new lobby. Oh, that was just for the trailer. Yes Wait, hold on hold on hold on hold on hold on hold on. Are you saying it's it transfers you into a brand new lobby Are you interrupting a whole a pre -existing lobby interrupting or new?",
+  "score": 3,
+  "reason": "Reacting to a Fortnite trailer, which is a video made by another party, so it falls under the reacting-to-video rule.",
+  "hook": "Kai Cenat's Fortnite trailer reaction",
+  "archetype": "reaction-first",
+  "payoff": "Streamer asks whether the trailer transfers players into a brand new lobby or interrupts an existing one; no clear punchline or reveal lands.",
+  "title": "Kai Cenat reacts to Fortnite Infinite Royale trailer",
+  "caption": "Kai breaks down the Fortnite lobby reveal. Did the trailer nail it? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#Fortnite"
+  ],
+  "risks": [
+   "Clip reacts to a game trailer video, which likely breaks the reacting-to-video rule",
+   "Transcript is fragmentary, so the visual content is unknown",
+   "No clear payoff within the transcript"
+  ],
+  "cut": [
+   44.8,
+   53.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.3,
+   "transcribe": 3.8,
+   "claude": 3.5
+  }
  }
 ]
