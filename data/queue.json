@@ -6416,5 +6416,43 @@
    "transcribe": 4.2,
    "claude": 3.4
   }
+ },
+ {
+  "id": "EphemeralJollyGooseGrammarKing-0b1i4iRFzIzoYfqR",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "?",
+  "views": 601,
+  "created_at": "2026-12-08T01:35:42Z",
+  "duration": 59.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/EphemeralJollyGooseGrammarKing-0b1i4iRFzIzoYfqR",
+  "added_at": "2026-12-08T23:34:08Z",
+  "stored": false,
+  "transcript": "think the greatest feeling of achieving what you're doing is when you're able to relive the dreams that you had as a kid. It's like there's certain things in your life when you're younger that inspires you and when you're able to have a full circle moment to where you're able to see and make the younger version of yourself happy. I think that's the greatest feeling of all time. It's the top 10 feeling and because of you guys, there's been so many opportunities I've been able to get and to have b",
+  "score": 3,
+  "reason": "Reflective gratitude talk with no visible action, stakes, or clear payoff; needs context and reads as slow for Shorts.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "Streamer says it's 'the greatest feeling of all time', a sentimental line with no comedic or dramatic beat.",
+  "title": "?",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No clear payoff or escalation in transcript; the sentiment depends on context the viewer lacks.",
+   "Topic is personal and religious (prayer, God), which may not suit a hype-focused channel.",
+   "Judged from transcript only; visuals may hold a moment the transcript doesn't show."
+  ],
+  "cut": [
+   0.0,
+   30.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.4,
+   "transcribe": 6.1,
+   "claude": 3.6
+  }
  }
 ]
