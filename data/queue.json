@@ -6261,5 +6261,160 @@
    "transcribe": 3.8,
    "claude": 3.5
   }
+ },
+ {
+  "id": "ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "marvel announcement",
+  "views": 25297,
+  "created_at": "2026-12-08T01:54:38Z",
+  "duration": 29.3,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
+  "added_at": "2026-12-08T10:56:19Z",
+  "stored": false,
+  "transcript": "Now a lot of people y 'all probably wondering y 'all kind Where are we gonna watch it? Where are we watching it at? Everybody say W Marvel We'll be watching this on YouTube and Twitch Cast the screens, bro on YouTube and Twitch",
+  "score": 3,
+  "reason": "Watch-party style clip: the streamer is setting up to watch a Marvel announcement on YouTube/Twitch, which breaks the no-watch-party rule and has no clear payoff of its own.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "No payoff; the clip is viewing logistics and a chant before the announcement itself.",
+  "title": "marvel announcement",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript only; the video could show a different event, but the audio points to a watch party of someone else's announcement.",
+   "Likely reacting to a third-party Marvel announcement, so it is not original content."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.2,
+   "transcribe": 2.6,
+   "claude": 4.6
+  }
+ },
+ {
+  "id": "BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "kai is being in a marvel movie thanking the fans",
+  "views": 2520,
+  "created_at": "2026-12-08T01:21:15Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq",
+  "added_at": "2026-12-08T10:56:28Z",
+  "stored": false,
+  "transcript": "what to say. I don't know what to say, bro. Oh, I think I got a, I think I got a huge announcement coming on tomorrow too. Like it's just so much. I'm just blessed, bro. I'm just, I'm just very thankful. Like I don't think I understand. I think the Marvel team over and over and over and over and over, bro, and bro, I just hope this opportunity, who knows in the, in the, in the long run, who knows what can happen, bro. Like, you never know what can happen, bro. Like, movies.",
+  "score": 3,
+  "reason": "Just Chatting thank-you monologue with no clear payoff or visible action; the Marvel claim is unverified and the clip needs context to make sense.",
+  "hook": "Kai Cenat's emotional Marvel news",
+  "archetype": "stakes-first",
+  "payoff": "Vague 'Movies.' remark after rambling about a Marvel opportunity; no reveal, punchline or reaction peak.",
+  "title": "Kai Cenat thanks fans after Marvel opportunity",
+  "caption": "Kai gets emotional about a Marvel opportunity. Do you think he's really landing a movie role? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting",
+   "#Marvel"
+  ],
+  "risks": [
+   "No clear payoff; speech is rambling and repetitive",
+   "Marvel movie claim is unverified from transcript alone; title must not overstate it",
+   "Video not seen; judged from transcript only",
+   "Could be reframed as a stronger clip only if a real announcement lands later in the stream"
+  ],
+  "cut": [
+   0.0,
+   30.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 3.0,
+   "claude": 5.0
+  }
+ },
+ {
+  "id": "HandsomeConfidentAdminTBTacoLeft-7r7NcfBxk8AW5Jou",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "w",
+  "views": 667,
+  "created_at": "2026-12-08T01:20:04Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/HandsomeConfidentAdminTBTacoLeft-7r7NcfBxk8AW5Jou",
+  "added_at": "2026-12-08T10:56:37Z",
+  "stored": false,
+  "transcript": "We let you watch the Marvel movies on the stream with that before I say yo, bro, what you mean? What you mean with that be fired? I said, what you mean with that now, this is what this is what I say. This is a pivotal moment for screaming though. I gotta listen, hear me out. Marvel is like the biggest franchise in cinema. They're baking. They set records more than before. They taking the chance to allow",
+  "score": 3,
+  "reason": "Reacting to or watching Marvel movies on stream falls under the watch-party/reacting-to-movies ban, and the transcript shows no clear payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none clear; the transcript is a debate about Marvel with no decisive beat",
+  "title": "w",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Movie reaction or watch-party content may violate source rules; transcript only, video not seen",
+   "No clear payoff within the clip; starts mid-conversation with context missing"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 2.1,
+   "claude": 2.7
+  }
+ },
+ {
+  "id": "ClearBreakablePassionfruitCeilingCat-SmmesZjHBom_FjsA",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "?",
+  "views": 456,
+  "created_at": "2026-12-08T01:14:52Z",
+  "duration": 59.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ClearBreakablePassionfruitCeilingCat-SmmesZjHBom_FjsA",
+  "added_at": "2026-12-08T10:56:43Z",
+  "stored": false,
+  "transcript": "We have X -Men, X -2, Iron Man, Captain America, the first Avenger. Like, when I was about, I vividly remember what we watched Captain America for the first time. I watched it with my family. Then we go Avengers, then we go Avengers, Age of Ultron, then we go Captain America, Civil War, then we go Thor -Ragnarok, then we go Avengers Infinity War. Then we go Avengers Endgame, then we go Shang -Chi and the Legend of the Ten - I haven't watched that one. I haven't watched that one. Also, fun fact, ",
+  "score": 3,
+  "reason": "Just Chatting monologue listing Marvel movies to watch in order with no clear payoff, and it leans on reacting to TV and movie content.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "None: the clip ends mid-list on an unfinished 'And -' with no reveal, scream, or punchline.",
+  "title": "?",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No clear payoff, and the clip needs context about the Marvel watch-order bit to make sense.",
+   "Talking about movies while watching Loki may read as reacting to TV/movies, which is off-limits.",
+   "Transcript only; the video may show something visually funny that the transcript doesn't capture."
+  ],
+  "cut": [
+   0.0,
+   45.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 4.2,
+   "claude": 3.4
+  }
  }
 ]
