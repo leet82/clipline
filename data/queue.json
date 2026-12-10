@@ -6454,5 +6454,123 @@
    "transcribe": 6.1,
    "claude": 3.6
   }
+ },
+ {
+  "id": "RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Peak X-Men Dialogue 🔥",
+  "views": 755,
+  "created_at": "2026-12-10T01:15:28Z",
+  "duration": 57.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/RelievedGeniusWombatPhilosoraptor-5991quoIPMfv2jJm",
+  "added_at": "2026-12-10T03:00:59Z",
+  "stored": false,
+  "transcript": "Why do you come here, Charles? Why do you ask questions which you already know the answers? Yes. You're continuing search for hope. You know, this plastic prison of theirs won't hold me forever. The war is still coming, Charles, and I intend to fight it. I will always be there. Old friend.",
+  "score": 2,
+  "reason": "Streamer is watching an X-Men film in Movie Night, which is a watch party/reaction to a movie and contains copyrighted dialogue, so it breaks the compliance rules.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No clear payoff; the lines are scripted movie dialogue, not a streamer reaction.",
+  "title": "Peak X-Men Dialogue 🔥",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "COPYRIGHT: movie dialogue from X-Men audible",
+   "WATCH PARTY: streamer is watching a film, not playing a game",
+   "Transcript suggests film audio only; judged from transcript without video"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.9,
+   "transcribe": 3.6,
+   "claude": 3.9
+  }
+ },
+ {
+  "id": "BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Wolverine uses his powers 👏",
+  "views": 691,
+  "created_at": "2026-12-10T00:30:26Z",
+  "duration": 54.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/BlindingPlainClipsdadChocolateRain-rTu9XnHh84Gy30he",
+  "added_at": "2026-12-10T03:01:08Z",
+  "stored": false,
+  "transcript": "Get out of my bar freak!",
+  "score": 2,
+  "reason": "Game is Movie Night, a watch party reacting to a movie (Wolverine), which is banned content.",
+  "hook": "Kai Cenat yells at Wolverine's bar scene",
+  "archetype": "verbatim quote",
+  "payoff": "Streamer shouts 'Get out of my bar freak!' at a movie scene; the moment depends on the film, not the streamer's gameplay.",
+  "title": "Kai Cenat Movie Night reaction",
+  "caption": "Kai Cenat yelling at a movie scene. Did he overreact? Tell us below! 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#MovieNight",
+   "#Twitch"
+  ],
+  "risks": [
+   "Reacting to a movie/TV content, so rejected under watch-party rule",
+   "Transcript only; the on-screen film content is not visible to me",
+   "Possible copyrighted film audio from Wolverine"
+  ],
+  "cut": [
+   12.7,
+   18.6
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.4,
+   "transcribe": 1.5,
+   "claude": 3.1
+  }
+ },
+ {
+  "id": "RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Avengers will assemble on Kai's stream! 😲 🔥 ⭐ on Dec 12 12pm EST!",
+  "views": 574,
+  "created_at": "2026-12-09T23:27:30Z",
+  "duration": 28.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/RoughMotionlessFishSmoocherZ-ih8Cv2_xLu5l2LHj",
+  "added_at": "2026-12-10T03:01:14Z",
+  "stored": false,
+  "transcript": "On December 12th, at 12 p .m. Eastern, the Avengers will be stepping foot in here and you guys, we're not gonna disclose on, I'm gonna keep everything a surprise. All I gotta say is make sure you are here. That's all I gotta say. That's all I gotta say, bro. Yo bro!",
+  "score": 3,
+  "reason": "Announcement teaser with no payoff: it promotes a Dec 12 event and reveals nothing, and it is a Movie Night stream, so it risks the watch-party/movie-reaction rule.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "None. The streamer only teases a surprise Avengers reveal and never shows it.",
+  "title": "Avengers will assemble on Kai's stream! 😲 🔥 ⭐ on Dec 12 12pm EST!",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "NO PAYOFF: announcement only, no reveal in clip",
+   "MOVIE CONTENT: Movie Night stream may involve watching film/TV, possible watch-party rule",
+   "Timing: event-date promo may go stale after Dec 12"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 2.9,
+   "claude": 2.5
+  }
  }
 ]
