@@ -6572,5 +6572,120 @@
    "transcribe": 2.9,
    "claude": 2.5
   }
+ },
+ {
+  "id": "ExquisiteWildStarGrammarKing-h2eM1WC1xnNdoBTI",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Marvel put Kai's actual height on his official S.H.I.E.L.D. ID",
+  "views": 2361,
+  "created_at": "2026-12-10T06:13:19Z",
+  "duration": 52.6,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ExquisiteWildStarGrammarKing-h2eM1WC1xnNdoBTI",
+  "added_at": "2026-12-10T19:42:28Z",
+  "stored": false,
+  "transcript": "Hurraya wait ya, hurraya wait hurraya Yooooooooooohhh Yooooooooooohhh That's a good pic to hear I'm on the team gay I'm on the team gay Damn That is lit Did you see that? 8, 5, 4.",
+  "score": 2,
+  "reason": "Game is Movie Night, so this is a watch party or reaction to a Marvel film, and the transcript reads like song lyrics, both of which are rejected.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Unclear from transcript; the Marvel ID height reveal is not in the spoken lines.",
+  "title": "Marvel put Kai's actual height on his official S.H.I.E.L.D. ID",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Reacting to a Marvel movie/TV content (watch party)",
+   "Transcript looks like song lyrics (copyrighted music)",
+   "Lines like 'on the team gay' may be a lyric or misheard slur-adjacent phrase; hateful-content risk if context is unclear",
+   "Cannot see video; judgement based on transcript and clip title only"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.6,
+   "transcribe": 8.3,
+   "claude": 3.4
+  }
+ },
+ {
+  "id": "TangibleRelievedYakinikuWow-_yXOsGIjwdE7NioB",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "?",
+  "views": 355,
+  "created_at": "2026-12-10T01:13:59Z",
+  "duration": 59.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/TangibleRelievedYakinikuWow-_yXOsGIjwdE7NioB",
+  "added_at": "2026-12-10T19:42:41Z",
+  "stored": false,
+  "transcript": "I'm Eric Boss from New Rockstars, YouTube channel, and we cover everything. We break down all the nerdy movies and TV shows that you love. We break down everything marvel. So I broke it down this movie at least three different times to find all the Easter eggs in it. And I'm gonna say I'm just honored to be here. I'm honored to be included. I'm so impressed with you. First of all, what, what, what, what, what? Let me go ahead and say something real quick. Remember what some of you were coming th",
+  "score": 2,
+  "reason": "Streamer is reacting to another creator's YouTube video (Eric Boss / New Rockstars) and there is no clear payoff or stakes.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none",
+  "title": "?",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "REACTION: reacts to another creator's video",
+   "NO PAYOFF: rambling intro with no clear beat",
+   "CONTEXT: needs more than 5s of context to make sense"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.4,
+   "transcribe": 12.2,
+   "claude": 2.3
+  }
+ },
+ {
+  "id": "ConsiderateKindPotPicoMause-k7rU-ijwqq8o9mV3",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "khi makes history",
+  "views": 374,
+  "created_at": "2026-12-09T23:14:41Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ConsiderateKindPotPicoMause-k7rU-ijwqq8o9mV3",
+  "added_at": "2026-12-10T19:42:57Z",
+  "stored": false,
+  "transcript": "for Doomsday. Now, I'm not going to allow, bro. This is history, y 'all. This is real history, bro. Like, this is like, this has never been done before and we are here. No, it's not a grisky. This is real, bro. Check, I'm going to be on an IRL tour, okay? So you can look at the detail and look at the special things that we had in these glass cases, bro. All right? Let's get",
+  "score": 3,
+  "reason": "Movie Night category; the transcript points to a movie/trailer (\"for Doomsday\") and an IRL museum tour, so this is reacting to other media with no clear payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "None identifiable; the hype line \"this is history\" lands but nothing visible pays it off in the transcript.",
+  "title": "khi makes history",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Possible movie or trailer audio (copyrighted), so it may be a watch-party or reaction clip, which is not permitted.",
+   "Context is unclear from transcript alone; the visual content is unknown.",
+   "No clear payoff or stakes in the transcript, so it would need more than 5s of context."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.2,
+   "transcribe": 2.7,
+   "claude": 3.6
+  }
  }
 ]
