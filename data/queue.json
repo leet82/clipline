@@ -6687,5 +6687,201 @@
    "transcribe": 2.7,
    "claude": 3.6
   }
+ },
+ {
+  "id": "RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "THUMB",
+  "views": 6919,
+  "created_at": "2026-12-10T22:26:32Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+  "added_at": "2026-12-11T10:15:46Z",
+  "stored": false,
+  "transcript": "Yeah, this is V1. This is V1 we got oh My gosh, no time. I was I had to help me Go chat Nice thumbnail right there, so I thumbnail oh my god, but I appreciate you, but I appreciate you have so much for coming",
+  "score": 3,
+  "reason": "Transcript is fragmented with no clear payoff; the moment is incoherent without context and would need more than 5s of setup to make sense.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No identifiable payoff; unclear jumble of lines about a thumbnail and chat.",
+  "title": "THUMB",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No clear payoff in transcript",
+   "Unclear context for Movie Night game moment; cannot verify visuals",
+   "Watch party or reacting to a video possible; not verifiable from transcript"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.3,
+   "transcribe": 3.1,
+   "claude": 3.6
+  }
+ },
+ {
+  "id": "CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "THUMB 2",
+  "views": 3040,
+  "created_at": "2026-12-10T22:28:37Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
+  "added_at": "2026-12-11T10:15:54Z",
+  "stored": false,
+  "transcript": "Now we're locked in bro. Thank you so much. Thank you. Thank you. Thank you. That was fun, Chad That was super fun No, this is actually crazy. This one right here. It's trialled. Chad. This is this one right here. Oh Yeah, it's crazy. Bleed like oh, yeah, this is tough. Hold on. Let me see this is",
+  "score": 3,
+  "reason": "No clear payoff: the transcript is setup and filler (thank-yous, 'this one right here', 'let me see') with no identifiable beat, and the context needed is more than 5 seconds.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No identifiable payoff in the transcript; the clip ends mid-sentence ('this is') at 28.6s.",
+  "title": "THUMB 2",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript suggests a Movie Night game segment, but the video is unseen, so the on-screen action could differ.",
+   "Transcript ends mid-sentence at 28.6s, so the clip may be cut off."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 2.6,
+   "claude": 4.0
+  }
+ },
+ {
+  "id": "EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Auraaaaa🔥",
+  "views": 603,
+  "created_at": "2026-12-10T04:17:51Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
+  "added_at": "2026-12-11T10:16:01Z",
+  "stored": false,
+  "transcript": "only guarantee you that bad guys won't even want to come out of their case. Well, your consideration? Oh my god. The Jericho.",
+  "score": 3,
+  "reason": "Game is Movie Night, which appears to be a watch-party or movie-reaction format, and the transcript is fragmentary with no clear payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Unclear exclamation 'Oh my god. The Jericho.' with no visible context from the transcript alone.",
+  "title": "Auraaaaa🔥",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Possible reaction to a movie or TV content, which is a compliance reject",
+   "Transcript is too sparse to confirm what happens on screen",
+   "Clip title 'Auraaaaa' gives no context and may be an inside reference"
+  ],
+  "cut": [
+   20.1,
+   25.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.9,
+   "claude": 3.3
+  }
+ },
+ {
+  "id": "SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "kai makes history",
+  "views": 473,
+  "created_at": "2026-12-09T23:17:55Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
+  "added_at": "2026-12-11T10:16:08Z",
+  "stored": false,
+  "transcript": "Okay, we lock in we lock in let me lock it we gonna have this right here with us My gosh Oh my gosh, bro. They brought the test and rack here just for me I ain't gonna touch it. All right. I'm gonna leave it right there. We're supposed to be all right You're gonna leave right there. This is so cool, bro chat. We have a lot of cool stuff to show y 'all and I think like there's doing a lot of you know different points of time",
+  "score": 2,
+  "reason": "Setup chatter with no clear payoff, and the Movie Night framing may mean reacting to a film, which is a compliance risk.",
+  "hook": "Kai Cenat's Movie Night setup",
+  "archetype": "stakes-first",
+  "payoff": "No clear payoff; the stretch is setup talk about a prop and 'lot of cool stuff to show'.",
+  "title": "Kai Cenat Movie Night stream moment",
+  "caption": "Anyone else sit through the Movie Night setup? Drop your take 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#MovieNight"
+  ],
+  "risks": [
+   "NOTHING HAPPENS: no payoff in transcript",
+   "MOVIE/TV: may be reacting to a film, check for watch-party framing",
+   "Judged from transcript only; video not seen"
+  ],
+  "cut": [
+   0.0,
+   30.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 3.6,
+   "claude": 5.7
+  }
+ },
+ {
+  "id": "MagnificentWanderingJellyfishTwitchRaid-qyOc_jHNiq63OY1_",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "riveting commentary",
+  "views": 327,
+  "created_at": "2026-12-09T23:48:21Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/MagnificentWanderingJellyfishTwitchRaid-qyOc_jHNiq63OY1_",
+  "added_at": "2026-12-11T10:16:18Z",
+  "stored": false,
+  "transcript": "Get out of my bar freak!",
+  "score": 3,
+  "reason": "Only one line of transcript with no visible setup or payoff, and the game 'Movie Night' may be a movie or TV watch format, which breaks the rules.",
+  "hook": "Kai Cenat gets kicked out of a bar",
+  "archetype": "verbatim quote",
+  "payoff": "A shouted line 'Get out of my bar freak!' with no clear visible outcome in the transcript.",
+  "title": "Kai Cenat Movie Night bar moment",
+  "caption": "Kai yelling at a bar freak, what happened before this? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#MovieNight"
+  ],
+  "risks": [
+   "Transcript is a single line, so the context and whether this is game footage or a movie/TV scene cannot be verified",
+   "Game 'Movie Night' may involve watching films, which would fall under the watch-party/reacting-to-movies rejection",
+   "Clip may need more than 5s of context to make sense",
+   "Could not confirm the source is not copyrighted media"
+  ],
+  "cut": [
+   14.7,
+   19.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.5,
+   "claude": 4.1
+  }
  }
 ]
