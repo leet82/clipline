@@ -1,48 +1,5 @@
 [
  {
-  "id": "FlaccidFrigidKoalaPipeHype-dkDLOpffddV2sebF",
-  "streamer": "KaiCenat",
-  "twitch_title": "где жрачка",
-  "views": 517,
-  "created_at": "2026-11-10T02:31:55Z",
-  "duration": 10.9,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/FlaccidFrigidKoalaPipeHype-dkDLOpffddV2sebF",
-  "added_at": "2026-11-12T00:34:38Z",
-  "stored": false,
-  "title": "Kai checks the fridge... it's empty",
-  "hashtags": [
-   "#KaiCenat",
-   "#Twitch",
-   "#StreamerMoments",
-   "#Shorts",
-   "#Funny"
-  ],
-  "score": 5,
-  "transcript": "Fridge let's see what's in his fridge nothing Let's see what else",
-  "status": "filtered"
- },
- {
-  "id": "ObeseFrailMomM4xHeh-ugeJOYV79Z2_ycR2",
-  "streamer": "KaiCenat",
-  "twitch_title": "kai calls you fake",
-  "views": 390,
-  "created_at": "2026-11-11T01:01:33Z",
-  "duration": 15.9,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/ObeseFrailMomM4xHeh-ugeJOYV79Z2_ycR2",
-  "added_at": "2026-11-12T00:34:44Z",
-  "stored": false,
-  "title": "Kai on people who talk big but don't follow through",
-  "hashtags": [
-   "#KaiCenat",
-   "#Twitch",
-   "#StreamerClips",
-   "#Shorts"
-  ],
-  "score": 3,
-  "transcript": "It's like sign fake about them though At the way he was talking once he felt like he could be able to achieve this like For him for him for him. You know what I'm saying?",
-  "status": "filtered"
- },
- {
   "id": "SillyTubularOilYee-GTZ5PXa-rOA8pYoA",
   "streamer": "KaiCenat",
   "login": "kaicenat",
@@ -6882,6 +6839,197 @@
    "download": 1.0,
    "transcribe": 1.5,
    "claude": 4.1
+  }
+ },
+ {
+  "id": "CogentNimbleMoonKeyboardCat-Egm9z4LnXIH9DDtN",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Grand Theft Auto VI",
+  "twitch_title": ".?",
+  "views": 611,
+  "created_at": "2026-12-11T00:06:46Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/CogentNimbleMoonKeyboardCat-Egm9z4LnXIH9DDtN",
+  "added_at": "2026-12-12T05:53:56Z",
+  "stored": false,
+  "transcript": "I like what she mad at me. Oh me first, naughty boy. All right, boy boy. Shider up. OK, we'll meet again on the end of the morning. Just put the box on her back. Boy boy, no talking. Strong silence. Good, that's awesome. Give me a little something. Oh yeah, cream it. Slide all over it. Amazing. Oh, finally, I'm doing the part. Yeah, you better wrap this shit up, bro. Hurry up. It's almost my turn. I want it. That's great. Sell the anticipation, Samantha. OK, camera one. Can you push it in tighte",
+  "score": 1,
+  "reason": "Transcript reads like an adult film or staged shoot (camera direction, sexual content, 'sell the anticipation') rather than GTA VI gameplay, so it fails compliance and has no clear game payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from the transcript",
+  "title": ".?",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Content appears sexual and not game-related; reject without further review",
+   "Transcript alone cannot confirm what is on screen; if this is a misclassified or mislabeled clip, a human should verify the video",
+   "Twitch clip title is unhelpful ('.?'), so metadata does not support the game label"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 6.4,
+   "claude": 2.8
+  }
+ },
+ {
+  "id": "CrackyTangibleArmadilloStrawBeary-lSd0MOS6xczQk2vz",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Avengers Aura",
+  "views": 589,
+  "created_at": "2026-12-10T16:53:45Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/CrackyTangibleArmadilloStrawBeary-lSd0MOS6xczQk2vz",
+  "added_at": "2026-12-12T05:54:07Z",
+  "stored": false,
+  "transcript": "",
+  "score": 2,
+  "reason": "No speech detected and the clip title is about watching a film (Avengers) during a Movie Night stream, which is a watch-party/reacting-to-another-creator's-video case with nothing verifiable happening.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from transcript; no speech to confirm any moment",
+  "title": "Avengers Aura",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Game is Movie Night (watch party of a film), likely reacting to copyrighted movie footage",
+   "No transcript speech, so no verifiable payoff or stakes",
+   "Only 589 views; no evidence of a standout moment"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 0.5,
+   "claude": 1.7
+  }
+ },
+ {
+  "id": "IncredulousBloodyWhaleTBCheesePull-mnGHPyWPVJ8fOyRo",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Kai laughs at sacred child and mother",
+  "views": 390,
+  "created_at": "2026-12-11T01:26:22Z",
+  "duration": 10,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/IncredulousBloodyWhaleTBCheesePull-mnGHPyWPVJ8fOyRo",
+  "added_at": "2026-12-12T05:54:10Z",
+  "stored": false,
+  "transcript": "Look pretty isn't it perfectly balanced this all",
+  "score": 3,
+  "reason": "Game is Movie Night, which is a watch-party/movie-reaction format, and the clip reacts to film content, so it breaks the compliance rule; the transcript is also too thin to show a clear payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No clear payoff: the transcript only shows a calm line ('pretty isn't it perfectly balanced this all') with no visible escalation or punchline.",
+  "title": "Kai laughs at sacred child and mother",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Reacting to a movie or film scene, which is a watch-party style compliance violation.",
+   "Transcript is too sparse to confirm what is on screen; judged from title and transcript only, not video.",
+   "Opening line is calm rather than mid-action or a loud reaction, which fails the hook frame rule."
+  ],
+  "cut": [
+   0.0,
+   10.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.8,
+   "transcribe": 1.2,
+   "claude": 3.0
+  }
+ },
+ {
+  "id": "GloriousPoliteDragonfruitKappa-5OHSEyjD7fBh5BRX",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "worst than a breakup",
+  "views": 337,
+  "created_at": "2026-12-11T02:57:36Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/GloriousPoliteDragonfruitKappa-5OHSEyjD7fBh5BRX",
+  "added_at": "2026-12-12T05:54:15Z",
+  "stored": false,
+  "transcript": "I don't feel so good. You're alright. I don't know what's happening. I don't want to get away. I don't want to go. I don't want to go. Stir and please. Please, I don't want to go. I don't want to go. Oh my god. It's just crazy.",
+  "score": 3,
+  "reason": "Dialogue reads like a movie or scripted scene being watched, not clear streamer action; the payoff at 28s is vague and needs more than 5s of context.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Streamer says 'Oh my god. It's just crazy.' with no visible or spoken event that explains it.",
+  "title": "worst than a breakup",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Possible watch-party or movie-reaction content (dialogue sounds scripted); reject rule applies if confirmed.",
+   "Long silent gap 12.6s to 28.0s with no visible context; cannot confirm from transcript alone.",
+   "No clear payoff or stakes in the transcript; hook would have to be misleading.",
+   "Unsure of the Movie Night game mechanics from the transcript; judged without video."
+  ],
+  "cut": [
+   0.0,
+   30.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 7.4,
+   "claude": 3.5
+  }
+ },
+ {
+  "id": "EndearingBrightCardRalpherZ-syscWX70D58X_fSZ",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "w movie",
+  "views": 322,
+  "created_at": "2026-12-10T15:53:42Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/EndearingBrightCardRalpherZ-syscWX70D58X_fSZ",
+  "added_at": "2026-12-12T05:54:27Z",
+  "stored": false,
+  "transcript": "to control. You talk about peace and you kill because it's fun. You have made me very desperate. You might not be glad that you did. To have the tesseract, to have power. Unlimited power. And for what?",
+  "score": 2,
+  "reason": "Game is Movie Night and the transcript is film dialogue, so this is a watch party reacting to a movie, which is disallowed.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "none; the payoff belongs to the movie dialogue, not the streamer's gameplay",
+  "title": "w movie",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Watch party or reaction to a movie: compliance reject",
+   "Dialogue appears to be copyrighted film audio",
+   "Transcript alone can't confirm the visuals, but the game title and dialogue both point to a movie"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 1.8,
+   "claude": 2.2
   }
  }
 ]
