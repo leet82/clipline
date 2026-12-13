@@ -7031,5 +7031,676 @@
    "transcribe": 1.8,
    "claude": 2.2
   }
+ },
+ {
+  "id": "ExcitedTubularMelonPraiseIt-2AA12gFagvu1g4qR",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Robert Downey Jr accidentally ends Kai's stream 😂",
+  "views": 65006,
+  "created_at": "2026-12-12T19:26:46Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ExcitedTubularMelonPraiseIt-2AA12gFagvu1g4qR",
+  "added_at": "2026-12-13T00:08:17Z",
+  "stored": false,
+  "transcript": "So happy, taking the time to even come here. It's almost half a million people watching right now. What? Yes. Well, that's a crowd. Yes. Bro, what up with this whole setup? How does this work? I, so like this, like, so like, okay. So this is what you call, this is what you call, I have two monitors. Right? You call. I don't like sitting there. Why did you just click? What? No, no, stop. Don't click.",
+  "score": 4,
+  "reason": "Payoff isn't visible in the transcript (only 'Don't click'), the guest's identity and stakes need context, and the opening 9s are setup, so it's unclear enough to fail the sound-off test.",
+  "hook": "Robert Downey Jr just ended Kai's stream",
+  "archetype": "reaction-first",
+  "payoff": "Kai yells 'No, no, stop. Don't click' after someone clicks, implying the stream got ended; the actual ending is not shown in the transcript.",
+  "title": "Kai Cenat x Robert Downey Jr accidentally ends stream",
+  "caption": "Robert Downey Jr just ended Kai's stream by clicking the wrong thing. Did he deserve that? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#RobertDowneyJr",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript never shows the stream ending itself; payoff is inferred from the title and 'Don't click'.",
+   "Guest identity and what was clicked need on-screen context.",
+   "Opening 0-9s is setup (crowd count, monitors); cut starts at 16s to avoid it.",
+   "Only the transcript was available; verify the visual payoff before posting.",
+   "Possible unlicensed background music or guest-related content; check the clip visually."
+  ],
+  "cut": [
+   15.8,
+   26.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.3,
+   "transcribe": 4.0,
+   "claude": 8.1
+  }
+ },
+ {
+  "id": "TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kevin Feige, the President of Marvel Studios pulls up to Kai Cenat's stream",
+  "views": 18963,
+  "created_at": "2026-12-12T18:12:36Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
+  "added_at": "2026-12-13T00:08:30Z",
+  "stored": false,
+  "transcript": "Go ahead and sit down right here. Go ahead and sit down right here. This is real. Can people understand this is real? Did you go to the other side? Yeah, come on, come on, come on, come on, come on. I'm just sitting on that. I'm just sitting on that. I'm just sitting on that. I'm just sitting on that. I'm just sitting on that. Yeah, I'm just sitting on that. Bro, oh my gosh, go ahead and sit down real quick. Let me go ahead, Chad. This is... Yo, you're actually real. Like... That is insane to me",
+  "score": 4,
+  "reason": "Cut from 23.7s to 25.6s is under 2s around one reaction line; the guest's identity is only spoken at 31.1s, outside a compliant cut, so the reveal cannot be shown honestly.",
+  "hook": "Kai Cenat's face when a surprise guest shows up live",
+  "archetype": "reaction-first",
+  "payoff": "Kai reacts 'Yo, you're actually real' to a surprise guest; the guest's identity is not confirmed within the trimmed cut.",
+  "title": "Kai Cenat surprise guest reaction (Just Chatting)",
+  "caption": "Kai goes quiet and then says 'you're actually real.' Who would you lose it over? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Too short (about 2s) to meet the 8-25s sweet spot without breaking the reaction-tail rule.",
+   "Guest identity is confirmed only later in the transcript ('Kevin, you are literally the MCU' at 31.1s), so the title and caption cannot name the guest from this cut.",
+   "Only the transcript was reviewed; visuals and whether the guest is visible are unverified."
+  ],
+  "cut": [
+   21.0,
+   28.5
+  ],
+  "qc_rounds": 2,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 11.3,
+   "claude": 29.6
+  }
+ },
+ {
+  "id": "CuteReliableDragonGingerPower-bEgfLr7BTYo-1hZp",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kai Cenat asked Anthony Mackie what his favorite meme of himself is",
+  "views": 3627,
+  "created_at": "2026-12-12T19:07:18Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/CuteReliableDragonGingerPower-bEgfLr7BTYo-1hZp",
+  "added_at": "2026-12-13T00:09:12Z",
+  "stored": false,
+  "transcript": "Look at what's cool. Look at my stuff. We have a view Good Yeah, I got this baby Look at these games Look at these games I did Yeah, yeah, yeah, look You are everywhere just for being yourself. That's how you take it It man life is good. Look at it Look at the cheekbones on that guy That's my grandma bone structure Oh my god Yo captain, how you feeling bro I'm good bro I will be good You guys I'm still your hair Oh, it's me You guys are in the army You guys are in the army You guys are in the ar",
+  "score": 4,
+  "reason": "Payoff ('You're a bad actor') lands at 57.6s, past the 70% mark, and the transcript is garbled with no clear setup, so it needs too much context to work for strangers.",
+  "hook": "Kai Cenat asks Anthony Mackie about his memes",
+  "archetype": "named callout",
+  "payoff": "Anthony Mackie's ribbing line 'You're a bad actor' after the captain/army banter, if that is what the audio actually says.",
+  "title": "Kai Cenat x Anthony Mackie roast his memes",
+  "caption": "Anthony Mackie gets roasted about his own memes. Would you take that roast? Drop your take below 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is garbled and unclear; verify the actual audio before any re-cut.",
+   "Payoff falls too late in the runtime to hold swipers.",
+   "Stranger-context gap: viewers may not know who Anthony Mackie is or what meme is referenced.",
+   "Celebrity guest content: confirm the source is permitted and no clip misrepresents the guest."
+  ],
+  "cut": [
+   51.8,
+   59.9
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 18.3,
+   "claude": 4.8
+  }
+ },
+ {
+  "id": "KnottySoftMomGingerPower-RhrKVpl670yvWW2_",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "RDJ Arrives",
+  "views": 2371,
+  "created_at": "2026-12-12T19:25:05Z",
+  "duration": 44.3,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/KnottySoftMomGingerPower-RhrKVpl670yvWW2_",
+  "added_at": "2026-12-13T00:09:36Z",
+  "stored": false,
+  "transcript": "Like you know I actually like like like oh my god Let's not let's not get carried away way to clear the room",
+  "score": 4,
+  "reason": "Transcript has only four fragmentary lines, with no visible setup for 'RDJ Arrives' and no clear payoff; it needs more than 5s of context to make sense.",
+  "hook": "KaiCenat's RDJ moment clears the room",
+  "archetype": "named callout",
+  "payoff": "Unclear: the line 'way to clear the room' may be a punchline, but without the arrival or what prompts it, the payoff can't be confirmed.",
+  "title": "KaiCenat RDJ Arrives Moment",
+  "caption": "Did this RDJ arrival go too far or was it perfect? Tell me your take 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is sparse: the visual context for 'RDJ Arrives' is unknown and the payoff may be unclear without video.",
+   "'RDJ' may refer to a real celebrity guest; confirm identity and avoid implying endorsement or unverified claims.",
+   "If the clip has a visible guest or room audience, check privacy and consent before posting.",
+   "Not a clip for paid campaign unless the brief allows; no campaign brief was given, so verify rules before posting."
+  ],
+  "cut": [
+   31.7,
+   41.5
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.7,
+   "claude": 5.1
+  }
+ },
+ {
+  "id": "BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kai Cenat tries to get the entire Avengers cast to pay attention to him",
+  "views": 1581,
+  "created_at": "2026-12-12T19:24:13Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
+  "added_at": "2026-12-13T00:09:44Z",
+  "stored": false,
+  "transcript": "How are you guys doing? Good, tired. Tired. Yeah, he just. Good. China. You guys remember. I came in from Venet Beach. Wait, where did you fly in? I got in last night. Last night. Yeah. I'm going to be in a drive. My gosh. Yeah, we're all. I don't want to be in a drive. Oh my gosh. Stay. I got a question. Oh. I don't want to be ruled by a ton of my names. I'm like, no, no. Oh my gosh. Nice. I was looking for you. Oh, what's this? What's this? I'm more comfortable in a man. OK, OK. Florence let m",
+  "score": 3,
+  "reason": "Transcript is fragmented and incoherent with no clear payoff; the Avengers premise is not visible in the words, so the moment can't be verified or cut cleanly.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No clear payoff is identifiable in the transcript.",
+  "title": "Kai Cenat tries to get the entire Avengers cast to pay attention to him",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is garbled and may be auto-generated, so the actual content is unclear.",
+   "Title claims a Marvel cast interaction that the transcript does not confirm.",
+   "Just Chatting content with no gameplay; needs a human to review the video before any re-evaluation."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 27.0,
+   "claude": 2.4
+  }
+ },
+ {
+  "id": "TangentialEndearingKoupreyKreygasm--HBBonV0vH9DZ7cA",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Letitia Wright, Wyatt Russell, and Kathryn Newton on Kai Cenat's Stream",
+  "views": 1064,
+  "created_at": "2026-12-12T18:53:56Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/TangentialEndearingKoupreyKreygasm--HBBonV0vH9DZ7cA",
+  "added_at": "2026-12-13T00:10:15Z",
+  "stored": false,
+  "transcript": "You know, oh my gosh, bro I'm feeling good. Yo, so hey, this is different from everything. I'll talk to y 'all probably do Yeah, this is a live stream. Wait, so what does explain that? What do you mean you don't have internet? I don't even read either What? Okay, can you explain to me what this is? Yes, I'll explain, okay? So what we call the people is chat. Yeah, okay, this is chat. Right now there's 360 ,000 people watching right now",
+  "score": 4,
+  "reason": "Setup-heavy guest explainer with no clear payoff; the viewer needs context on who the celebrity guests are and why they don't know what chat is.",
+  "hook": "Celebs ask what Kai's chat actually is",
+  "archetype": "verbatim quote",
+  "payoff": "No clear payoff; guests asking what live streaming and chat are, with no punchline or reveal landing.",
+  "title": "KaiCenat stream: guests ask what chat is",
+  "caption": "Celebs learning what Kai's chat is. Did you know this already? Tell me below 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is sparse and partly garbled; judged from text only, not video",
+   "Guest identities need context a stranger won't have, so the moment needs more than 5s of setup",
+   "No clear payoff in the transcript; the clip may have a visual gag not captured in text"
+  ],
+  "cut": [
+   26.1,
+   59.2
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.2,
+   "transcribe": 3.6,
+   "claude": 4.7
+  }
+ },
+ {
+  "id": "ImpartialGiantAlfalfaDendiFace-HH9ul1CzueiRLsrS",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "President of Marvel talks about possibility of miles morales in doomsday",
+  "views": 608,
+  "created_at": "2026-12-12T18:16:48Z",
+  "duration": 37.1,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ImpartialGiantAlfalfaDendiFace-HH9ul1CzueiRLsrS",
+  "added_at": "2026-12-13T00:10:24Z",
+  "stored": false,
+  "transcript": "Yes, I don't even know how to ask you because with us you actually say an actual answer So it's like I'm dying to see a IRL Multimeralis Is that a possibility or is things on phone you seen the trailer to the new Spider -Verse movie? That is yes, I have a theory that's the that is where you will see miles next and I've not seen the movie I'm extremely excited. Okay. I do have a theory on that. Yeah Like I think something's gonna have into where it connects it's over here, but Not yeah, I mean, y",
+  "score": 3,
+  "reason": "Talk-only Just Chatting Q&A about a Marvel rumour with no clear payoff, needs outside context, and the transcript trails off unfinished.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "None: the clip ends mid-thought ('yeah, I mean') with no reveal, punchline or reaction.",
+  "title": "President of Marvel talks about possibility of miles morales in doomsday",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No visual check possible; judged from transcript only.",
+   "Content is speculation about a film, not gameplay; a hook would need to lean on the Marvel rumour, risking misleading framing.",
+   "Relies on Doomsday/Miles Morales context a stranger won't have.",
+   "No payoff or reaction beat in the transcript."
+  ],
+  "cut": [
+   0.0,
+   37.1
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 3.7,
+   "claude": 3.2
+  }
+ },
+ {
+  "id": "KathishCautiousFungusBudStar-4xYXg0me5VXmJO1E",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kai's top clips",
+  "views": 493,
+  "created_at": "2026-12-12T18:05:00Z",
+  "duration": 16.8,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/KathishCautiousFungusBudStar-4xYXg0me5VXmJO1E",
+  "added_at": "2026-12-13T00:10:32Z",
+  "stored": false,
+  "transcript": "He's like, I'm right down. I'm still he got away. So he got away. Lacey's fat. Keep going. I'm going to be a scared. We're going to be a child. Thanks for telling me, Chad. Send his vaping. Hold on. Whatever. That's what it's saying. Get the chat. We have to be updated the hell on my car. Chad. No. Everybody.",
+  "score": 2,
+  "reason": "Incoherent chat with no clear payoff; nothing visibly happens and it needs context to make sense, and 'Lacey's fat' is a body-shaming remark.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "No clear payoff; transcript is fragmented chat talk with no identifiable reveal, reaction or fail.",
+  "title": "Kai's top clips",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No identifiable payoff in transcript",
+   "Body-shaming remark about a third party ('Lacey's fat')",
+   "Transcript may be auto-generated and garbled; cannot verify content from video",
+   "Just Chatting content with unclear stakes for non-viewers"
+  ],
+  "cut": [
+   0.0,
+   16.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 7.2,
+   "claude": 3.2
+  }
+ },
+ {
+  "id": "AbstruseGoldenClamPrimeMe-TmufiyMS27n1NCti",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "🍿",
+  "views": 1348,
+  "created_at": "2026-12-11T21:59:59Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/AbstruseGoldenClamPrimeMe-TmufiyMS27n1NCti",
+  "added_at": "2026-12-13T00:10:44Z",
+  "stored": false,
+  "transcript": "So it's a cool shit the new Avengers and Bob Bill would turn",
+  "score": 2,
+  "reason": "Movie Night is a watch party reacting to a movie, which the compliance rules exclude, and the transcript is too fragmented to find a clear payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from transcript",
+  "title": "🍿",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Movie/watch-party content is out of scope regardless of payoff",
+   "Transcript is sparse with only two lines over 30s, so the moment cannot be verified",
+   "Clip title is only an emoji, giving no context"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.6,
+   "claude": 2.1
+  }
+ },
+ {
+  "id": "TriumphantMoistSquirrelPupper-6CyewMF5l-_NMy3z",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "no way kia",
+  "views": 801,
+  "created_at": "2026-12-12T00:03:13Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/TriumphantMoistSquirrelPupper-6CyewMF5l-_NMy3z",
+  "added_at": "2026-12-13T00:10:48Z",
+  "stored": false,
+  "transcript": "",
+  "score": 1,
+  "reason": "No speech in transcript and the game is Movie Night, which looks like a watch party or reacting to a movie, so it's a compliance reject and there is no identifiable payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from transcript",
+  "title": "no way kia",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No speech detected, so the moment cannot be judged from audio",
+   "Game 'Movie Night' suggests watching a film or TV content, which is a compliance reject",
+   "Twitch title 'no way kia' gives no context on what happened"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 0.7,
+   "claude": 2.2
+  }
+ },
+ {
+  "id": "EndearingIntelligentMinkGivePLZ-8QufL0k-gVcJR8pA",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "got his ahh",
+  "views": 599,
+  "created_at": "2026-12-11T17:15:09Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/EndearingIntelligentMinkGivePLZ-8QufL0k-gVcJR8pA",
+  "added_at": "2026-12-13T00:10:52Z",
+  "stored": false,
+  "transcript": "",
+  "score": 2,
+  "reason": "No speech detected and the Twitch title gives no clear moment; nothing verifiable happens, so no payoff can be judged or cut.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from transcript",
+  "title": "got his ahh",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is empty; content cannot be verified from audio alone",
+   "Game is Movie Night, which may involve watching videos or reacting to films; possible watch-party/reaction compliance issue",
+   "Title 'got his ahh' suggests a visual reaction but cannot be confirmed"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 0.7,
+   "claude": 1.9
+  }
+ },
+ {
+  "id": "PreciousCoweringSwallowPeteZarollTie-r9-Xe92SzN7FPVfN",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "кай сенат про равшана",
+  "views": 476,
+  "created_at": "2026-12-11T19:34:27Z",
+  "duration": 5,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/PreciousCoweringSwallowPeteZarollTie-r9-Xe92SzN7FPVfN",
+  "added_at": "2026-12-13T00:10:56Z",
+  "stored": false,
+  "transcript": "Beere! Beere!",
+  "score": 2,
+  "reason": "Only 5s of unclear audio ('Beere! Beere!') with no visible payoff, and Movie Night suggests a watch party reacting to a film, which is a compliance reject.",
+  "hook": "Kai shouts 'Beere!' at Movie Night",
+  "archetype": "verbatim quote",
+  "payoff": "A shouted 'Beere! Beere!' with no clear punchline or context in the transcript.",
+  "title": "KaiCenat Movie Night 'Beere!' moment",
+  "caption": "Kai yelling 'Beere!' mid-stream, what does it mean? Drop your take below 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#MovieNight"
+  ],
+  "risks": [
+   "Game is Movie Night, possibly a watch party or movie reaction, which is prohibited",
+   "Transcript is only two words, so the moment cannot be verified from audio alone",
+   "Russian-titled source clip references Ravshan, which needs context a stranger won't have",
+   "Unable to view video, so the visual payoff is unknown"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 1.4,
+   "claude": 4.2
+  }
+ },
+ {
+  "id": "YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "Sue Storm impressing Kai",
+  "views": 403,
+  "created_at": "2026-12-11T23:15:01Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
+  "added_at": "2026-12-13T00:11:02Z",
+  "stored": false,
+  "transcript": "I will not sacrifice my child for this world, but I will not sacrifice this world for my child. We will face this together. We will fight this together and we will defeat this together as a family.",
+  "score": 3,
+  "reason": "Reacting to a movie (Movie Night, Sue Storm dialogue), which is a watch-party/reaction-to-film format the rules prohibit, and the transcript reads as lines from a film.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none",
+  "title": "Sue Storm impressing Kai",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Clip is a movie/film reaction, not gameplay; the spoken lines appear to be movie dialogue.",
+   "Transcript alone gives no clear payoff from the streamer."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.9,
+   "claude": 2.5
+  }
+ },
+ {
+  "id": "TemperedFlaccidWrenTwitchRPG-X8wB7mT_MKAoDWna",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "son",
+  "views": 613,
+  "created_at": "2026-12-11T05:41:19Z",
+  "duration": 27.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/TemperedFlaccidWrenTwitchRPG-X8wB7mT_MKAoDWna",
+  "added_at": "2026-12-13T00:11:08Z",
+  "stored": false,
+  "transcript": "PASS IS SO",
+  "score": 2,
+  "reason": "Game is Movie Night, a watch-party/movie-reaction format that the compliance rules exclude, and the transcript is a single unfinished fragment with no clear payoff.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none identifiable from transcript",
+  "title": "son",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript has one fragment only (\"PASS IS SO\" at 3.7s); the moment cannot be verified from text alone.",
+   "Movie Night is a watch-party format: reacting to movies is a rejection criterion.",
+   "Cannot confirm whether any copyrighted film audio is audible without the video."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.4,
+   "claude": 3.2
+  }
+ },
+ {
+  "id": "OnerousNurturingBaguetteSmoocherZ-DgzIJCIO_yFmYTzI",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "LMAO",
+  "views": 368,
+  "created_at": "2026-12-11T20:58:31Z",
+  "duration": 21.4,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/OnerousNurturingBaguetteSmoocherZ-DgzIJCIO_yFmYTzI",
+  "added_at": "2026-12-13T00:11:13Z",
+  "stored": false,
+  "transcript": "For him, sometimes... What aggressive friends you would send? We are not friends, Alexi. No, we're just disposable delinquents. Whatever you are, the light inside you is bright green, man. How about this? You are a team of scrappy anti -heroes. Yeah, I go thunderbolts. What? You learn.",
+  "score": 3,
+  "reason": "Movie Night is a watch-party stream reacting to a film (Thunderbolts dialogue), which the compliance rules exclude.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Streamer jokes about the film's anti-heroes and 'Thunderbolts' with no standalone moment.",
+  "title": "LMAO",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Reacting to a movie: copyrighted film content and out-of-context dialogue",
+   "Transcript-only review; video not checked"
+  ],
+  "cut": [
+   11.6,
+   21.1
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 2.5,
+   "claude": 2.3
+  }
+ },
+ {
+  "id": "OddDaintyAubergineUnSane-Twr_ShjZ0vkmLsuI",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "funny affff lol",
+  "views": 388,
+  "created_at": "2026-12-11T19:29:49Z",
+  "duration": 36.8,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/OddDaintyAubergineUnSane-Twr_ShjZ0vkmLsuI",
+  "added_at": "2026-12-13T00:11:19Z",
+  "stored": false,
+  "transcript": "Stay with me! You're gonna live, let me live! Haha! Stay in LONGER! I'm gonna live! Sweet little puppy. It's how society really act though. I don't think he's gonna make it. God!",
+  "score": 3,
+  "reason": "Movie Night may be reacting to film content (a watch-style reaction, which is out of bounds), and the transcript has no clear payoff or self-contained beat.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Streamer says 'I don't think he's gonna make it. God!' over an unclear on-screen event; the stakes and outcome need context the transcript doesn't provide.",
+  "title": "funny affff lol",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Unsure whether Movie Night footage is a film or TV clip; if so this is a reaction to someone else's video and is rejected under compliance.",
+   "Transcript alone lacks context for 'Stay with me' and 'he's not gonna make it'; cannot tell what is at stake.",
+   "Only the 34.4s line reads as a possible payoff, and it isn't clearly tied to anything visible.",
+   "Clip title 'funny affff lol' gives no concrete moment to build a hook around."
+  ],
+  "cut": [
+   0.0,
+   36.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.9,
+   "transcribe": 5.3,
+   "claude": 3.6
+  }
+ },
+ {
+  "id": "KitschyAgitatedArugulaSoonerLater-Ny5I84qf8tr8DAP8",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "emotional",
+  "views": 307,
+  "created_at": "2026-12-11T05:43:01Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/KitschyAgitatedArugulaSoonerLater-Ny5I84qf8tr8DAP8",
+  "added_at": "2026-12-13T00:11:29Z",
+  "stored": false,
+  "transcript": "",
+  "score": 2,
+  "reason": "Game is Movie Night (watch-party/movie reaction format) and the transcript has no speech, so there is no verifiable payoff or hook.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "none detected",
+  "title": "KaiCenat emotional moment (rejected)",
+  "caption": "Not posted. Rejected for compliance review. 🎥 @kaicenat",
+  "hashtags": [],
+  "risks": [
+   "Watch-party/movie content: reacting to film may violate compliance rules",
+   "No speech detected, so no moment can be confirmed from the transcript",
+   "Twitch title 'emotional' is not a verifiable payoff"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 1.0,
+   "claude": 3.1
+  }
  }
 ]
