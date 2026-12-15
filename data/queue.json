@@ -7743,5 +7743,42 @@
    "transcribe": 4.3,
    "claude": 4.8
   }
+ },
+ {
+  "id": "GleamingSucculentTigerPanicVis-hTG43FPqoJnkx64r",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Chris Evans knows about streaming",
+  "views": 322,
+  "created_at": "2026-12-13T12:29:36Z",
+  "duration": 45.4,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/GleamingSucculentTigerPanicVis-hTG43FPqoJnkx64r",
+  "added_at": "2026-12-15T05:07:40Z",
+  "stored": false,
+  "transcript": "Everybody is up for it for the old to don't know what streaming is or it's a lot of people watching right now To see out in the flesh is crazy, but those who don't know what streaming is is that what you said Damn You know good too. I like how I say by this, but how are you guys doing?",
+  "score": 3,
+  "reason": "Idle chat with garbled transcript and no clear payoff; the only reaction ('Damn' at 23.6s) lacks context, so it fails the payoff test.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "A single 'Damn' with no visible or spoken cause in the transcript.",
+  "title": "Chris Evans knows about streaming",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is garbled, so the actual moment is unclear without the video.",
+   "Clip title references Chris Evans but the transcript does not confirm the context; unverifiable framing."
+  ],
+  "cut": [
+   19.8,
+   25.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 3.1,
+   "claude": 3.1
+  }
  }
 ]
