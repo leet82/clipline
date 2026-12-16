@@ -7780,5 +7780,286 @@
    "transcribe": 3.1,
    "claude": 3.1
   }
+ },
+ {
+  "id": "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "rdj",
+  "views": 4274,
+  "created_at": "2026-12-16T01:57:16Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
+  "added_at": "2026-12-16T15:24:05Z",
+  "stored": false,
+  "transcript": "He said he said were you from kid and I'm thinking hold on It's each arm time to test to see if I'm out of the side because last time he said were you funky? He said at the Spidey so am I like am I mouth so I'm like yo wait hold on What's going on right now, but like he like were you from kid and I'm like I'm gonna Bronx He said Queens I'm like yo, he like yo bro. I want you to understand",
+  "score": 3,
+  "reason": "Garbled Just Chatting story with no clear payoff or hook; it needs more context than 5s and the transcript is too unclear to build a faithful cut.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No identifiable payoff; the clip ends on an unfinished line ('I want you to understand').",
+  "title": "rdj",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is garbled and may be misheard, so the actual moment is unclear",
+   "No visual context available to confirm a payoff",
+   "Story depends on off-clip context (who 'he' is and the Bronx/Queens exchange)"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 4.1,
+   "claude": 3.8
+  }
+ },
+ {
+  "id": "BillowingElegantZucchiniOSkomodo-lUuv_se7BuPRy2c9",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Ray's Birthday Gift To Kai",
+  "views": 1077,
+  "created_at": "2026-12-16T06:07:08Z",
+  "duration": 59.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/BillowingElegantZucchiniOSkomodo-lUuv_se7BuPRy2c9",
+  "added_at": "2026-12-16T15:24:14Z",
+  "stored": false,
+  "transcript": "Your watch My second yo you and bang up me co -watches Yeah, he got me like three years ago like bang up me one like dude, but this one is Gosh, oh you snap bro. How much is this? Yeah, bro. Thank you so much games your bow. This is like a",
+  "score": 3,
+  "reason": "Garbled transcript with no clear payoff; the gift reveal is unintelligible and the clip needs more context than it provides, so it is not safe to publish.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Possible gift reveal ('oh you snap bro. How much is this?') but the transcript is too garbled to confirm what happens.",
+  "title": "Ray's Birthday Gift To Kai",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is largely garbled, so the actual content cannot be verified from text alone",
+   "Possible watch/gift unboxing; if the content is reacting to another creator's video or TV, it would also be rejected",
+   "No clear payoff or stakes identifiable; would need a re-check of the video before any cut is considered"
+  ],
+  "cut": [
+   29.4,
+   49.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.2,
+   "transcribe": 3.1,
+   "claude": 3.9
+  }
+ },
+ {
+  "id": "CallousSincereCheddarWow-CEPkXIVzmxewW9JU",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "kai got surprised at disney",
+  "views": 1499,
+  "created_at": "2026-12-16T01:42:33Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/CallousSincereCheddarWow-CEPkXIVzmxewW9JU",
+  "added_at": "2026-12-16T15:24:23Z",
+  "stored": false,
+  "transcript": "To the campus and go see some things, right? I got a call from Disney, bro I'm gonna call from Disney and it like they want they want me to come out and Go um look at some things and meet up and just talk about some things. I walk into a room Right I walk into a big office, right? And I see a bunch of TV screens on the wall and all those TV screens was a vintage doomsday Okay, and it had my name And I was paying the king bro. I was at",
+  "score": 4,
+  "reason": "Story-driven talk with no clear payoff in the clip; the Disney reveal is unclear and the transcript cuts off mid-sentence, so it needs more than 5s of context.",
+  "hook": "KaiCenat walks into a Disney office",
+  "archetype": "stakes-first",
+  "payoff": "Unclear: the streamer sees his name on the TV screens showing a vintage doomsday, but the transcript cuts off before the punchline.",
+  "title": "KaiCenat's wild Disney office story",
+  "caption": "Kai walks into a Disney office and sees his name on the screens. What would you do? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "NO CLEAR PAYOFF: transcript cuts off mid-sentence at 27.7s",
+   "CONTEXT: needs the Disney call backstory to make sense",
+   "Unverified: video not seen, judged from transcript only"
+  ],
+  "cut": [
+   17.8,
+   28.9
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 4.0,
+   "claude": 4.2
+  }
+ },
+ {
+  "id": "OnerousThirstySushiFloof--IrpQouSznLdzbki",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "😂",
+  "views": 552,
+  "created_at": "2026-12-16T01:52:24Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/OnerousThirstySushiFloof--IrpQouSznLdzbki",
+  "added_at": "2026-12-16T15:24:32Z",
+  "stored": false,
+  "transcript": "Tell everybody shut the fuck up He like So boom jokingly I say You're right shut the fuck up and the niggas clip it and then they just ran with it and I was like damn bro You feel me it's like they all like it is what it is But I didn't care though because chat you gotta understand bro and a lot of y 'all be defending me and I do appreciate it But y 'all gotta",
+  "score": 3,
+  "reason": "Talking-only clip with no clear payoff; the 'shut up' context needs more than 5s of setup, and the slur in the transcript is risky for a hook.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "none clear; the streamer just explains being clipped and defended by chat",
+  "title": "😂",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Slur spoken in transcript (quoted lyric-like phrasing); would need removal or avoidance",
+   "Needs more than 5s of context to make sense",
+   "No visible action or payoff in transcript; cannot verify from video",
+   "Cut ends mid-sentence at 29.8s"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 6.9,
+   "claude": 3.5
+  }
+ },
+ {
+  "id": "PreciousGlamorousCrocodileRaccAttack-SyE0WbkGafmZiSjx",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "😂",
+  "views": 426,
+  "created_at": "2026-12-16T01:50:51Z",
+  "duration": 50.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/PreciousGlamorousCrocodileRaccAttack-SyE0WbkGafmZiSjx",
+  "added_at": "2026-12-16T15:24:43Z",
+  "stored": false,
+  "transcript": "But you have to think I'm human, bro. I'm trying not to fan out I'm trying not to fan out So bullshit come through the door I'm like, okay, what kind of have we okay? We're starting now like it's real so I like You're the first I'm out for it. I'm like nervous. They a list, bro They a list so I've seen them. I'm like yo, okay, it's real So I'm like, okay, let me get some time. I'm gonna talk to them. I'm talking. I look to my left It's for more people coming in So I'm like, okay, huh? We have to",
+  "score": 3,
+  "reason": "Just Chatting clip with a garbled transcript and no clear payoff; it needs more context than 5s and nothing clearly lands.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "No identifiable payoff; the speech trails off at 50s mid-sentence ('then it was what's') while the streamer describes panic about a 'V1' and people coming in.",
+  "title": "😂",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "No clear payoff or visible event confirmed from transcript alone; judged without video.",
+   "Transcript is heavily garbled, so the story may be misread.",
+   "Refers to a 'list' and a 'V1' with no context, which would confuse non-viewers.",
+   "Possible campaign or channel-context issues unknown since no brief was given."
+  ],
+  "cut": [
+   0.0,
+   45.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.2,
+   "transcribe": 6.3,
+   "claude": 3.1
+  }
+ },
+ {
+  "id": "SaltyFamousWaterKappaRoss-sSxC8Qnx-y8vtlFg",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Anthony Mackie calls Kai a bad actor",
+  "views": 340,
+  "created_at": "2026-12-15T12:09:37Z",
+  "duration": 22.1,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/SaltyFamousWaterKappaRoss-sSxC8Qnx-y8vtlFg",
+  "added_at": "2026-12-16T15:24:54Z",
+  "stored": false,
+  "transcript": "I can't, I can't, I can't, I can't, I can't. Wait, do you know who I am? Yeah! Yeah! Oh man. So y 'all told him, yeah, I know who I am this whole time. But y 'all kept it cool for me to be in the movie. No, you're a bad actor, that's what I'm saying. No, no, no. No, no, no, no. You're a good actor, but you're really bad. You see right now, guys. Go ahead. I can do it all, bro.",
+  "score": 5,
+  "reason": "Named-callout banter with a quotable payoff at 14.8s; cut now ends within 1.5s of the reaction, with no compliance issues visible in the transcript.",
+  "hook": "Anthony Mackie: 'good actor, but really bad'",
+  "archetype": "verbatim quote",
+  "payoff": "Mackie's 'you're really bad' lands at 14.8s after the 'good actor, but' setup, followed by Kai's 'You see right now, guys' reaction.",
+  "title": "Anthony Mackie roasts KaiCenat's acting | Just Chatting",
+  "caption": "Anthony Mackie says Kai's a good actor, but really bad. Agree or nah? Comments 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting",
+   "#AnthonyMackie"
+  ],
+  "risks": [
+   "Cut is only about 6.1s, shorter than the 8-25s sweet spot, so it may feel abrupt; the 'bad actor' callout at 10.2s is the only context and the movie itself is never named.",
+   "Payoff ends at 14.8s and the cut ends at 16.3s, so the 'You see right now, guys' reaction may be clipped mid-line; verify on video.",
+   "Hook is a near-verbatim quote ('You're a good actor, but you're really bad'); check the audio before posting.",
+   "Movie context and who is speaking are not in the transcript; confirm from the video that Mackie is identifiable and the exchange works sound-off.",
+   "If a movie or set audio is audible in the stream, check for copyrighted material before posting.",
+   "No visual check possible; confirm the reaction does not run into off-screen content.",
+   "QC: The payoff timing is wrong. The claim says 'you're really bad' lands at 14.8s after setup, but the cut is only 6.1s long and the transcript places 'really bad' at 4.8s. Correct the payoff note to match the transcript timestamps.",
+   "QC: The claimed reaction 'You see right now, guys' is not in the transcript. The transcript ends at 'You see' at 4.8s. Either trim the cut so the full reaction line is included before 6.1s, or remove the reaction from the payoff claim.",
+   "QC: The hook may not stop a stranger with no context. Anthony Mackie and Kai are unclear to viewers who don't know them. Add a clearer on-screen cue, such as 'Anthony Mackie roasts Kai's acting', so the hook works with sound off."
+  ],
+  "cut": [
+   10.0,
+   16.7
+  ],
+  "qc_rounds": 2,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 10.3,
+   "claude": 37.8
+  }
+ },
+ {
+  "id": "SarcasticDaintyThymeOSkomodo-Y3HW0PAl7VQA18Bq",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "",
+  "twitch_title": "broo",
+  "views": 371,
+  "created_at": "2026-12-14T17:18:04Z",
+  "duration": 12,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/SarcasticDaintyThymeOSkomodo-Y3HW0PAl7VQA18Bq",
+  "added_at": "2026-12-16T15:25:43Z",
+  "stored": false,
+  "transcript": "If you're nearing me on the track, you let me know to charge. To charge for that. Boy. Sniper. You're charged. You're charged. You're going to pay you with this niche. Soak you out with him. You say, I'm dead. I'm dead. Soak you out with him. Soak you out with him.",
+  "score": 2,
+  "reason": "Transcript reads like rap lyrics or a music performance (repetitive rhymed lines), which is copyright risk, and there is no clear payoff or game context.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No identifiable payoff; the lines are repetitive lyric-style phrasing.",
+  "title": "broo",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "MUSIC: transcript looks like song lyrics; possible copyrighted music",
+   "Game unknown and no clear payoff from transcript alone",
+   "Judged from transcript only, video not seen"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 12.2,
+   "claude": 2.8
+  }
  }
 ]
