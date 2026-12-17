@@ -8061,5 +8061,47 @@
    "transcribe": 12.2,
    "claude": 2.8
   }
+ },
+ {
+  "id": "CooperativeProudPidgeonOSkomodo-yr2Efy6I6IMbLMz9",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": ".",
+  "views": 306,
+  "created_at": "2026-12-16T05:07:58Z",
+  "duration": 44.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/CooperativeProudPidgeonOSkomodo-yr2Efy6I6IMbLMz9",
+  "added_at": "2026-12-17T05:52:18Z",
+  "stored": false,
+  "transcript": "A lot like damn bro, everybody say happy birthday to Kyle bro, ho lay Yeah, we want to do Yeah, what do you want to do Yeah, you want to draw somewhere? I bet what all right, let's go Let's go take your car Let's take your car What you mean with my car Let's go take your car No, let's see what car you got Chad, he's pranking me No, go are you wrong, Chad?",
+  "score": 3,
+  "reason": "Fragmented chat with no clear payoff or setup that makes sense in under 5s; reads as idle talk and a prank tease.",
+  "hook": "KaiCenat's car prank goes sideways",
+  "archetype": "named callout",
+  "payoff": "Unclear; the prank ('chad, he's pranking me') is only implied by fragmented speech with no visible reaction or action confirmed from transcript alone.",
+  "title": "KaiCenat car prank moment",
+  "caption": "Prank or real? Did Kai get pranked back? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is fragmented and ambiguous; cannot confirm the payoff without video",
+   "No clear beat or escalation; likely needs more context than 5s",
+   "Possible birthday/prank content involving other people; verify consent and no harassment",
+   "Source type 'permitted' but no campaign brief given; confirm the channel's rules before posting"
+  ],
+  "cut": [
+   0.0,
+   44.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 2.7,
+   "transcribe": 2.8,
+   "claude": 4.1
+  }
  }
 ]
