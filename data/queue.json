@@ -85,128 +85,6 @@
   }
  },
  {
-  "id": "CoySmallRabbitJonCarnage-z_EBFmSRzM4EW7uV",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "Kai Cenat Shoots a Basketball For The First Time in GTA 6 😮‍💨🥳",
-  "views": 340,
-  "created_at": "2026-11-22T01:45:40Z",
-  "duration": 13,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/CoySmallRabbitJonCarnage-z_EBFmSRzM4EW7uV",
-  "added_at": "2026-11-23T00:54:05Z",
-  "stored": false,
-  "transcript": "Aim, shoot!",
-  "score": 4,
-  "reason": "Transcript is only 'Aim,' and 'shoot!' with no visible outcome, so there is no confirmed payoff and the clip can't be judged as a complete beat.",
-  "hook": "Kai's first GTA 6 basketball shot",
-  "archetype": "mid-action",
-  "payoff": "Unconfirmed: the transcript does not show whether the basketball shot goes in or misses, or any reaction.",
-  "title": "Kai Cenat Shoots Basketball First Time in GTA 6",
-  "caption": "Kai's first GTA 6 basketball shot, mid-aim. Did it go in? Tell me your take 🎥 @kaicenat",
-  "hashtags": [
-   "#GTA6",
-   "#KaiCenat"
-  ],
-  "risks": [
-   "Transcript too sparse to confirm the payoff or outcome; review the video before any re-cut.",
-   "Unsure whether the shot is a sports minigame or free roam; check no story content is involved.",
-   "If the clip is re-cut, verify no licensed radio music is audible (MUSIC: mute/replace radio if so)."
-  ],
-  "cut": [
-   0.3,
-   13.0
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 1.2,
-   "transcribe": 2.3,
-   "claude": 5.4
-  }
- },
- {
-  "id": "DeadStrongShrewPeteZarollTie-D0zPJW0an0d9FDMm",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "npc in GTA6 is crazy 💀",
-  "views": 379,
-  "created_at": "2026-11-21T21:49:48Z",
-  "duration": 42.7,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/DeadStrongShrewPeteZarollTie-D0zPJW0an0d9FDMm",
-  "added_at": "2026-11-23T00:54:14Z",
-  "stored": false,
-  "transcript": "C'mon, seriously, put your face up against the glass in time. You can literally see them trained in for a dickless society. No dicks, like it'll be illegal, like a dick genocide. I can't say I can't believe that shit, but the sad thing is I can't. Serious, bro! Go kick it out! Dip in their tabloids and pure liquid tea! Ridiculous game! Ridiculous! Like an army of dick -tare and female. Right there, plain sight, not even hot. What? Can I sell something? How would these worth, brother mate? 20 dol",
-  "score": 3,
-  "reason": "Rambling, hard to follow, and no clear payoff; the NPC price-haggling beat at the end is a weak, context-dependent ending, and the crude sexual humour adds risk without a clear hook.",
-  "hook": "Kai Cenat's NPC rant in GTA 6",
-  "archetype": "reaction-first",
-  "payoff": "Unclear: the streamer asks an NPC whether he can sell something and gets a price question, with no visible outcome in the transcript.",
-  "title": "Kai Cenat rants at GTA 6 NPCs",
-  "caption": "Kai goes off on GTA 6 NPCs. Did the game earn this rant? Tell me your take. 🎥 @kaicenat",
-  "hashtags": [
-   "#GTA6",
-   "#KaiCenat"
-  ],
-  "risks": [
-   "No clear payoff in transcript; needs video review to confirm a moment exists",
-   "Crude sexual language throughout; likely not brand-safe for TikTok",
-   "Transcript is garbled and may be mis-transcribed, so the content is uncertain",
-   "MUSIC: check for audible licensed radio",
-   "VIOLENCE: none evident in transcript"
-  ],
-  "cut": [
-   0.0,
-   42.7
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 1.0,
-   "transcribe": 4.4,
-   "claude": 5.0
-  }
- },
- {
-  "id": "UnsightlyIgnorantEmuM4xHeh-78J-4at7nCh5_FRt",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "Ayo 😭😭😭😭😭",
-  "views": 304,
-  "created_at": "2026-11-21T02:45:17Z",
-  "duration": 15,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/UnsightlyIgnorantEmuM4xHeh-78J-4at7nCh5_FRt",
-  "added_at": "2026-11-23T00:54:24Z",
-  "stored": false,
-  "transcript": "",
-  "score": 2,
-  "reason": "No speech detected and no clear payoff; the title alone gives no context, so nothing can be verified or hooked.",
-  "hook": "",
-  "archetype": "",
-  "payoff": "none identifiable from transcript",
-  "title": "Ayo 😭😭😭😭😭",
-  "caption": "",
-  "hashtags": [],
-  "risks": [
-   "Transcript is empty, so the moment cannot be judged from audio; video unseen",
-   "Twitch title 'Ayo' with crying emojis suggests a reaction but the cause is unknown; may be story content (GTA 6 story beats are off-limits)",
-   "Possible licensed radio music if audible; unverified"
-  ],
-  "cut": [
-   0.0,
-   15.1
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 0.9,
-   "transcribe": 1.3,
-   "claude": 2.7
-  }
- },
- {
   "id": "SpoopyScaryRaccoonRaccAttack-_t4ZGL4ioHd1jAbE",
   "streamer": "KaiCenat",
   "login": "kaicenat",
@@ -3863,6 +3741,130 @@
    "download": 1.5,
    "transcribe": 4.4,
    "claude": 6.0
+  }
+ },
+ {
+  "id": "PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "walmart shopping with kai and agent",
+  "views": 2474,
+  "created_at": "2026-12-22T22:33:27Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
+  "added_at": "2026-12-23T11:29:18Z",
+  "stored": false,
+  "transcript": "No, bro, really? Really, bro? It's hard. Yeah, but you did the damage to the property. It was more important. And then you didn't retire him? Wow. We get a wow on the chat. You bring you by? And then break. I just... It was good. It was so funny. Thank you, man. Oh, you're doing weird. No, I'm just shopping. Which I gave... Which I...",
+  "score": 3,
+  "reason": "Fragmented chat-driven talk with no clear payoff or visible action; needs more than 5s of context to make sense and the 'damage to the property' bit is unclear.",
+  "hook": "Kai's Walmart run gets weird",
+  "archetype": "verbatim quote",
+  "payoff": "Kai says 'No, I'm just shopping' after being asked if he is doing weird things, which is a weak, context-dependent line.",
+  "title": "KaiCenat Walmart shopping with agent (Just Chatting)",
+  "caption": "Kai shopping at Walmart with his agent, the chat went wild. What would you have done? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is fragmented and the story context (property damage, retiring someone) cannot be verified without the video.",
+   "No clear payoff moment; the clip reads as talk with no visible stakes.",
+   "Could contain off-camera people or sensitive content; review the video before any posting.",
+   "Music or in-store audio may be audible; check before posting."
+  ],
+  "cut": [
+   0.0,
+   29.6
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.4,
+   "transcribe": 3.2,
+   "claude": 3.8
+  }
+ },
+ {
+  "id": "ObliqueTenaciousRabbitTriHard-Bxq-M6GUxjH4ruiV",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "THIS YOUR COMP LMFAO",
+  "views": 565,
+  "created_at": "2026-12-22T21:29:23Z",
+  "duration": 38.7,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ObliqueTenaciousRabbitTriHard-Bxq-M6GUxjH4ruiV",
+  "added_at": "2026-12-23T11:29:26Z",
+  "stored": false,
+  "transcript": "How much? How much? Oh my gosh! God damn it!",
+  "score": 3,
+  "reason": "Transcript is sparse, with long silences and no identifiable setup or stakes; the 'How much?' line and comp title lack context, and a possible bet or purchase could be gambling-adjacent, so it can't be verified as safe.",
+  "hook": "KaiCenat's 'How much?' moment",
+  "archetype": "verbatim quote",
+  "payoff": "Streamer exclaims 'God damn it!' after 'Oh my gosh', but the cause is not visible in the transcript.",
+  "title": "KaiCenat Just Chatting: 'God damn it!' moment",
+  "caption": "Kai's 'How much?' then 'God damn it!' moment. What happened here, and was it a bet? Tell me your take 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting",
+   "#Twitch"
+  ],
+  "risks": [
+   "Context unclear from transcript alone; video needed to confirm what 'How much?' refers to.",
+   "Possible gambling or bet content; verify before any use.",
+   "Long silence from 1.0s to 11.4s makes the opening slow; trim if reconsidered.",
+   "Clip title 'THIS YOUR COMP LMFAO' suggests a competitive or game moment not evident in transcript."
+  ],
+  "cut": [
+   11.2,
+   17.8
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 1.2,
+   "claude": 4.9
+  }
+ },
+ {
+  "id": "ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "$cam With Your Friends",
+  "twitch_title": "KAI CAUGHT FANUM LACKIN",
+  "views": 317,
+  "created_at": "2026-12-23T01:22:09Z",
+  "duration": 35.6,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
+  "added_at": "2026-12-23T11:29:33Z",
+  "stored": false,
+  "transcript": "oh my god are you sure you want to see it is so big in a girl are you sure I'm sure oh my god I'm like I want to say this so bad I'm so fucking dripping right now dripping right now like I like are you ready to see this? are you ready? yeah shinnies you're in luck today would you like to hear the world proposal?",
+  "score": 2,
+  "reason": "Transcript is sexualized innuendo with no clear payoff, and the moment depends on context we can't see (the Fanum joke), so it fails the compliance and hook checks.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "Unclear: a tease ending on 'hear the world proposal?' with no visible payoff in the transcript.",
+  "title": "KAI CAUGHT FANUM LACKIN",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Sexual/suggestive content throughout; likely fails platform and campaign suitability",
+   "No clear payoff in transcript; cannot verify from transcript alone",
+   "Relies on context of Fanum/caught lacking, needs more than 5s of context",
+   "Video not seen; judged only from transcript and metadata"
+  ],
+  "cut": [
+   14.2,
+   35.7
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.0,
+   "transcribe": 2.5,
+   "claude": 3.4
   }
  }
 ]
