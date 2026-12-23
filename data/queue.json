@@ -85,45 +85,6 @@
   }
  },
  {
-  "id": "SpoopyScaryRaccoonRaccAttack-_t4ZGL4ioHd1jAbE",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "IRL",
-  "twitch_title": "Kai goes on a real GTA 6 mission",
-  "views": 361,
-  "created_at": "2026-11-22T03:50:26Z",
-  "duration": 30,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/SpoopyScaryRaccoonRaccAttack-_t4ZGL4ioHd1jAbE",
-  "added_at": "2026-11-23T14:39:33Z",
-  "stored": false,
-  "transcript": "I'm on the phone call. Wait, wait kid. Motherfucker. Huh? What the fuck is my shit at? What the fuck is good? I'm talking to him right now. He's actually going ahead. He's honest with me. Show us what the fuck up. You're fucking my money right now. You just hit me out. You hear that? All right. I need you to go. Take care. Take care this year. Right now, nigga. I don't know what you got going on. I'm gonna make sure it's good. Don't worry about me. He got going on. All right. Listen, listen, lis",
-  "score": 3,
-  "reason": "Phone call about money with no visible action or clear payoff; the GTA 6 title doesn't match the IRL game tag and the transcript shows no GTA 6 mission, so the framing is misleading.",
-  "hook": "",
-  "archetype": "",
-  "payoff": "Kai says 'We gon' be rich' after an unclear money conversation, which needs context to land.",
-  "title": "Kai goes on a real GTA 6 mission",
-  "caption": "",
-  "hashtags": [],
-  "risks": [
-   "MISLEADING TITLE: says GTA 6 mission but game is IRL and transcript is a phone call",
-   "Money/deal talk may read as gambling or investment hype; compliance unclear",
-   "Heavy profanity and repeated 'nigga' usage",
-   "Unable to see video; cannot confirm what is on screen"
-  ],
-  "cut": [
-   0.0,
-   30.0
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 1.6,
-   "transcribe": 5.9,
-   "claude": 5.3
-  }
- },
- {
   "id": "ApatheticSplendidGrouseDAESuppy-cUPr0DVodtjALdUz",
   "streamer": "KaiCenat",
   "login": "kaicenat",
@@ -3865,6 +3826,48 @@
    "download": 1.0,
    "transcribe": 2.5,
    "claude": 3.4
+  }
+ },
+ {
+  "id": "ConcernedResoluteBatRiPepperonis-VTfu6D6mJ900Zjtk",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "BRO HIT THE WRONG BUTTON😂",
+  "views": 324,
+  "created_at": "2026-12-23T00:15:04Z",
+  "duration": 28.8,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ConcernedResoluteBatRiPepperonis-VTfu6D6mJ900Zjtk",
+  "added_at": "2026-12-23T18:59:56Z",
+  "stored": false,
+  "transcript": "You know what? Yeah, you got it, bro. Don't call my dickers! What the fuck? Yo! I ain't gonna lie. I ain't gonna talk with you. I ain't gonna lie.",
+  "score": 3,
+  "reason": "No clear payoff: the transcript is fragmented, the 'wrong button' moment is unexplained, and the lines don't build to a single beat.",
+  "hook": "KaiCenat hits the wrong button",
+  "archetype": "reaction-first",
+  "payoff": "Unclear; a 'What the fuck? Yo!' reaction at 11.3s with no visible cause in the transcript.",
+  "title": "KaiCenat hits the wrong button",
+  "caption": "What button did he actually hit? Tell me what you think happened 👇 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is unclear and may be missing context; the video may show the cause, so verify before any re-cut",
+   "Possible lyric-like phrasing ('I ain't gonna lie' repeated); check for copyrighted music",
+   "Strong profanity and a possibly offensive word ('dickers'); check for slur or hateful content",
+   "Just Chatting is low-context; the clip may need more than 5s of setup to make sense"
+  ],
+  "cut": [
+   7.0,
+   13.2
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.8,
+   "transcribe": 2.8,
+   "claude": 3.7
   }
  }
 ]
