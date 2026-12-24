@@ -85,91 +85,6 @@
   }
  },
  {
-  "id": "ApatheticSplendidGrouseDAESuppy-cUPr0DVodtjALdUz",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "damn bruh",
-  "views": 336,
-  "created_at": "2026-11-23T01:09:13Z",
-  "duration": 44.1,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/ApatheticSplendidGrouseDAESuppy-cUPr0DVodtjALdUz",
-  "added_at": "2026-11-24T02:55:23Z",
-  "stored": false,
-  "transcript": "Oh no!",
-  "score": 2,
-  "reason": "Transcript has only one spoken line ('Oh no!' at 2.8s) across 44s, so there is no identifiable payoff or context to judge the moment from.",
-  "hook": "KaiCenat's GTA VI 'Oh no!' moment",
-  "archetype": "reaction-first",
-  "payoff": "Unclear from transcript; only the 'Oh no!' reaction is audible, and the on-screen event is unknown.",
-  "title": "KaiCenat GTA VI: 'Oh no!' Moment",
-  "caption": "Kai's 'Oh no!' in GTA VI says it all. What went wrong for him? Tell me in the comments 🎥 @kaicenat",
-  "hashtags": [
-   "#KaiCenat",
-   "#GTAVI"
-  ],
-  "risks": [
-   "Transcript is nearly empty; cannot verify what happens on screen",
-   "Unknown whether the event involves graphic violence; if so, add 'VIOLENCE: check first 7s'",
-   "Unknown whether licensed radio music is audible; if so, add 'MUSIC: mute/replace radio'",
-   "Possible story spoiler if the moment is a mission or cutscene; verify before any reconsideration",
-   "Clip title 'damn bruh' gives no context; needs a manual watch before posting"
-  ],
-  "cut": [
-   0.0,
-   5.4
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 1.2,
-   "transcribe": 1.9,
-   "claude": 5.0
-  }
- },
- {
-  "id": "YawningNimbleCheetahKAPOW-8UVSu4w5z4RZj_OF",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "kai cenat when you up",
-  "views": 372,
-  "created_at": "2026-11-22T18:35:17Z",
-  "duration": 22,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/YawningNimbleCheetahKAPOW-8UVSu4w5z4RZj_OF",
-  "added_at": "2026-11-24T02:55:32Z",
-  "stored": false,
-  "transcript": "Pay your rate. This will be your rate. This will be your end. This will be your kids. This is a way to win. I'm gonna win like literally. Take my money.",
-  "score": 3,
-  "reason": "Transcript reads like song lyrics or a repeated audio bit with no clear on-screen action or payoff, so it risks copyrighted music and fails the context test.",
-  "hook": "Kai Cenat's rate lines, explained in-clip",
-  "archetype": "verbatim quote",
-  "payoff": "Unclear; the closing line 'Take my money' is the only candidate punchline and it lacks visible context.",
-  "title": "Kai Cenat GTA 6 clip",
-  "caption": "Kai Cenat says 'take my money' in GTA 6. Did he earn it? Tell us your take 👀 🎥 @kaicenat",
-  "hashtags": [
-   "#KaiCenat",
-   "#GTA6"
-  ],
-  "risks": [
-   "MUSIC: transcript looks like lyrics or a song; verify before any use",
-   "No visible game action can be confirmed from transcript alone; judged from speech only",
-   "Lacks clear stakes or payoff; needs more context than 5s",
-   "Title and caption are placeholders and should not be used if the clip is re-evaluated as keep"
-  ],
-  "cut": [
-   7.3,
-   19.4
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 0.9,
-   "transcribe": 10.7,
-   "claude": 4.3
-  }
- },
- {
   "id": "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u",
   "streamer": "KaiCenat",
   "login": "kaicenat",
@@ -3868,6 +3783,82 @@
    "download": 1.8,
    "transcribe": 2.8,
    "claude": 3.7
+  }
+ },
+ {
+  "id": "PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "he not lil uzi vert😭✌🏽",
+  "views": 1577,
+  "created_at": "2026-12-23T23:34:47Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
+  "added_at": "2026-12-24T11:29:45Z",
+  "stored": false,
+  "transcript": "now bro you think I have to be carrying right now bro I have to be yes I'm doing good right now bro hey you're too wishy I'm not a little earthy for it bro let's get you go over here wow oh what the could you just turn off as I approach it oh Christmas streets please please please please allow me to find some people to bring to this party",
+  "score": 2,
+  "reason": "Transcript reads like song lyrics (repeated 'please please please', rhyming Christmas-party lines) and has no clear payoff or moment, so it risks copyrighted music and nothing visibly happens.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "No identifiable payoff; fragmented speech with no clear action or reaction.",
+  "title": "he not lil uzi vert😭✌🏽",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "MUSIC: transcript may be lyrics or audible music, copyright risk",
+   "No clear payoff or escalation from the transcript alone",
+   "Transcript is fragmented; judged from text only, not video"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.6,
+   "transcribe": 3.0,
+   "claude": 2.9
+  }
+ },
+ {
+  "id": "FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "🎅🏽THROWING THE BIGGEST CHRISTMAS PARTY EVER🎅🏽DAY 6/7🎅🏽",
+  "views": 443,
+  "created_at": "2026-12-23T23:49:51Z",
+  "duration": 31.6,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3",
+  "added_at": "2026-12-24T11:29:53Z",
+  "stored": false,
+  "transcript": "I want to miss you, I'm Merry Christmas, I want to miss you, I'm Merry Christmas, I want to miss you, I'm Merry Christmas from the bottom of my heart. Have a nice day, y 'all. Yeah, I'll be safe, y 'all. I want to pay for that table over there. I've got somebody there. Oh.",
+  "score": 3,
+  "reason": "Transcript reads like repeated song lyrics (likely copyrighted music playing) with no clear payoff or setup-to-payoff beat.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "None identifiable; the only candidate beat is an unclear 'somebody there. Oh.' line at 29.9s.",
+  "title": "🎅🏽THROWING THE BIGGEST CHRISTMAS PARTY EVER🎅🏽DAY 6/7🎅🏽",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "MUSIC: transcript looks like song lyrics; copyrighted audio likely",
+   "Clip may be mostly idle chat with no clear payoff",
+   "Judged from transcript only, not video"
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 0.8,
+   "transcribe": 2.0,
+   "claude": 2.6
   }
  }
 ]
