@@ -85,88 +85,6 @@
   }
  },
  {
-  "id": "BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "ron and marlon?",
-  "views": 1569,
-  "created_at": "2026-11-24T22:27:30Z",
-  "duration": 40.4,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u",
-  "added_at": "2026-11-25T00:44:59Z",
-  "stored": false,
-  "transcript": "Let me do it to be too. Oh my gosh, bro. Damn, bro. I can't believe oh, check my room. Yeah, miss my room Teddy, I miss my room. Oh My gosh, I'm so mad like oh my gosh, bro like yo Oh my god, I cannot believe you sold that bro. Phantom Ron Ron Who else But we need big wagers, bro. Tell we need to do big wagers, bro. I don't care, bro",
-  "score": 3,
-  "reason": "No clear payoff or self-contained beat; the transcript is fragmented, needs more than 5s of context, and centres on wagering talk that risks a gambling-stream flag.",
-  "hook": "",
-  "archetype": "",
-  "payoff": "No identifiable payoff; the lines trail off without a clear punchline, reveal, or fail.",
-  "title": "ron and marlon?",
-  "caption": "",
-  "hashtags": [],
-  "risks": [
-   "GAMBLING: wagering talk ('big wagers') may fall under casino/gambling rejection; verify whether it is in-game betting or real money.",
-   "CONTEXT: the 'Ron and Marlon' / 'sold that' / 'Phantom' references are unexplained and may hint at story content; cannot verify from transcript alone.",
-   "UNSURE: judged from transcript only, not the video."
-  ],
-  "cut": [
-   0.0,
-   5.0
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 1.2,
-   "transcribe": 4.6,
-   "claude": 3.9
-  }
- },
- {
-  "id": "MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Grand Theft Auto VI",
-  "twitch_title": "lol",
-  "views": 1489,
-  "created_at": "2026-11-24T20:37:40Z",
-  "duration": 19.4,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh",
-  "added_at": "2026-11-25T00:45:09Z",
-  "stored": false,
-  "transcript": "Oh my God",
-  "score": 2,
-  "reason": "Transcript has only a single 'Oh my God' at 4.5s with no visible stakes, context or payoff, so it cannot be judged as a complete moment.",
-  "hook": "Kai Cenat's GTA 6 jaw-drop moment",
-  "archetype": "reaction-first",
-  "payoff": "Unclear: only the line 'Oh my God' at 4.5s; the transcript shows no event that causes it.",
-  "title": "Kai Cenat GTA 6 reaction clip",
-  "caption": "Kai just said 'Oh my God' in GTA 6. What do you think set him off? 🎥 @kaicenat",
-  "hashtags": [
-   "#KaiCenat",
-   "#GTA6",
-   "#GTAVI"
-  ],
-  "risks": [
-   "Transcript has no content beyond one line, so the on-screen event is unknown; needs manual review of the video before any reuse.",
-   "If the reaction is to a story cutscene or mission outcome, reject under GTA 6 rules.",
-   "VIOLENCE: check first 7s if the reaction is to a kill or gore.",
-   "MUSIC: mute/replace radio if licensed music is audible.",
-   "Clip title 'lol' gives no context; do not rely on it."
-  ],
-  "cut": [
-   2.8,
-   9.4
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 0.9,
-   "transcribe": 1.5,
-   "claude": 4.2
-  }
- },
- {
   "id": "TiredGoldenWerewolfStrawBeary-6jFm_HT9SxNzv_EV",
   "streamer": "KaiCenat",
   "login": "kaicenat",
@@ -4026,6 +3944,87 @@
    "download": 1.3,
    "transcribe": 17.8,
    "claude": 3.8
+  }
+ },
+ {
+  "id": "FunnyLaconicEggnogDerp-VIHw1HPzFmCIpS1d",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "kai play gta to much lol",
+  "views": 690,
+  "created_at": "2026-12-24T19:48:24Z",
+  "duration": 29.9,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/FunnyLaconicEggnogDerp-VIHw1HPzFmCIpS1d",
+  "added_at": "2026-12-25T06:13:36Z",
+  "stored": false,
+  "transcript": "He actually makes T -sucks. I'm not going what he does. Yo, so I got a question. Yes, sir. So why? It's my first time walking into a jewelry store. Oh. And forever. Okay. And just like after playing GTA 6, it's just like... You know? You're not thinking about like... No, we wronged this. No, no, no, I'm not thinking about that. No, I have to play GTA 6. It's like, yo. It's crazy, man.",
+  "score": 2,
+  "reason": "Just Chatting clip with incoherent transcript and no clear payoff; it's talk about GTA 6 with no visible action, so nothing happens and it needs context to make sense.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "No identifiable payoff; the streamer trails off with vague reactions like 'It's crazy, man.'",
+  "title": "kai play gta to much lol",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "NO PAYOFF: transcript is fragmented and vague",
+   "GTA 6 mention could be read as story or spoiler talk without visible context",
+   "Judged from transcript only; video may show an action beat not captured in speech"
+  ],
+  "cut": [
+   0.0,
+   30.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 2.3,
+   "transcribe": 3.6,
+   "claude": 2.6
+  }
+ },
+ {
+  "id": "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "GUN EXPLODES ON KAI",
+  "views": 518,
+  "created_at": "2026-12-24T21:24:25Z",
+  "duration": 43.1,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
+  "added_at": "2026-12-25T06:13:44Z",
+  "stored": false,
+  "transcript": "Look at it. That's tall. What the fuck?",
+  "score": 4,
+  "reason": "Transcript is too sparse to verify what caused the gun explosion; the 43s runtime has only three short lines, so the context needed to make the payoff clear is missing.",
+  "hook": "Kai's gun explodes on him",
+  "archetype": "reaction-first",
+  "payoff": "Streamer shouts 'What the fuck?' as the gun explodes on screen (only inferable from the clip title and the reaction line)",
+  "title": "KaiCenat's gun explodes mid-stream (Just Chatting)",
+  "caption": "Kai's gun just blew up on him, what would you have done? Drop your take below 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting",
+   "#TwitchClips"
+  ],
+  "risks": [
+   "Transcript has only three lines, so the explosion cause and whether it was a staged prop are unverified; check the video before any use.",
+   "Clip is 43s with no visible setup in the transcript; the cut depends on the video showing the build-up.",
+   "Possible safety or injury moment; confirm nobody was hurt and the clip is not misleading.",
+   "Source type is permitted but no campaign brief was given, so confirm the clip is allowed to be reposted."
+  ],
+  "cut": [
+   5.4,
+   10.5
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.1,
+   "transcribe": 1.2,
+   "claude": 4.8
   }
  }
 ]
