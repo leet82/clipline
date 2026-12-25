@@ -3944,5 +3944,88 @@
    "transcribe": 3.7,
    "claude": 4.8
   }
+ },
+ {
+  "id": "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "kai got scared",
+  "views": 304,
+  "created_at": "2026-12-24T19:18:13Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
+  "added_at": "2026-12-25T00:15:44Z",
+  "stored": false,
+  "transcript": "Fuck it. Yeah. Fuck it. Fuck it. All right, what did you all write? What did you all write? What's up?",
+  "score": 3,
+  "reason": "No identifiable payoff: sparse transcript of 'Fuck it' and 'what did you all write?' with no visible stakes, escalation or reveal, and the context is unclear.",
+  "hook": "Kai Cenat asks chat what they wrote",
+  "archetype": "verbatim quote",
+  "payoff": "None identifiable from the transcript.",
+  "title": "KaiCenat Just Chatting: chat writes, Kai reacts",
+  "caption": "Kai asks chat what they wrote. What was your answer? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is too sparse to confirm any payoff; the video may hold the real moment.",
+   "Context of 'what did you all write' is unknown, so the hook could mislead.",
+   "Profanity in opening line; review for platform rules before any use."
+  ],
+  "cut": [
+   0.0,
+   30.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.8,
+   "transcribe": 2.7,
+   "claude": 3.2
+  }
+ },
+ {
+  "id": "TastyTemperedHumanDAESuppy-O1bvD1vwz3sRbuWH",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "i was in kai cenats stream",
+  "views": 358,
+  "created_at": "2026-12-24T00:45:51Z",
+  "duration": 31.8,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/TastyTemperedHumanDAESuppy-O1bvD1vwz3sRbuWH",
+  "added_at": "2026-12-25T00:15:52Z",
+  "stored": false,
+  "transcript": "Hey man Yes it is, yes it is I see you you have a hot dog out of anork. Can you even hear? No, wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait that might actually be talked about wait what the hell Wait actually I still can't hear you wait",
+  "score": 4,
+  "reason": "Fan-call chat with broken audio and no clear payoff; the 'what the hell' moment needs more context than 5s allows.",
+  "hook": "Kai Cenat stream call goes wrong",
+  "archetype": "reaction-first",
+  "payoff": "Streamer reacts 'wait what the hell' to something said on the call, but the transcript doesn't show what it was.",
+  "title": "Kai Cenat stream call gets weird",
+  "caption": "Kai reacts to a stream call that went sideways. What would you have said? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript is garbled (e.g. 'anork'), so the actual content is unclear; verify against the video.",
+   "Audio problems on the call (can't hear) make the moment hard to follow sound-off.",
+   "Caller identity and consent for a fan appearing on stream are unverified.",
+   "No campaign brief provided; confirm the source is permitted for clipping."
+  ],
+  "cut": [
+   17.2,
+   22.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.3,
+   "transcribe": 17.8,
+   "claude": 3.8
+  }
  }
 ]
