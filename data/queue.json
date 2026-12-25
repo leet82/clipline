@@ -3944,5 +3944,48 @@
    "transcribe": 1.2,
    "claude": 4.8
   }
+ },
+ {
+  "id": "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Just Chatting",
+  "twitch_title": "Kai got scared",
+  "views": 334,
+  "created_at": "2026-12-24T21:22:53Z",
+  "duration": 30,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
+  "added_at": "2026-12-25T21:19:56Z",
+  "stored": false,
+  "transcript": "This has to be one of the most creative gifts I have ever ever seen, bro. This is Fire Gang. Look at it, that's tough. What the fuck? This has to be one of the most creative gifts I have ever seen, bro.",
+  "score": 4,
+  "reason": "Gift reveal lacks clear payoff: the object is never identified and the line repeats, so it needs more than 5s of context to land.",
+  "hook": "KaiCenat's wildest Christmas gift reaction",
+  "archetype": "reaction-first",
+  "payoff": "Streamer exclaims 'What the fuck?' at the gift reveal, but the gift's nature is never explained in the transcript.",
+  "title": "Kai Cenat reacts to a wild Christmas gift",
+  "caption": "Kai's reaction to this gift says it all. What would you have done? 🎥 @kaicenat",
+  "hashtags": [
+   "#KaiCenat",
+   "#JustChatting"
+  ],
+  "risks": [
+   "Transcript only; visuals unknown, so the gift and reaction may be clearer on screen and worth rechecking.",
+   "Gift identity and context are not in the transcript; viewers may not understand the reveal.",
+   "Repeated line suggests a rewatch or recap, so the moment may be weak as a standalone clip.",
+   "Possible background music not visible in transcript; check before posting.",
+   "Hook must avoid 'bro' and all caps per style rules if this clip is reworked."
+  ],
+  "cut": [
+   14.8,
+   21.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.8,
+   "transcribe": 2.9,
+   "claude": 4.3
+  }
  }
 ]
