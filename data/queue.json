@@ -3781,5 +3781,44 @@
    "transcribe": 15.1,
    "claude": 1.8
   }
+ },
+ {
+  "id": "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "",
+  "twitch_title": "bro as soon as the teacher calls him out",
+  "views": 615,
+  "created_at": "2026-12-28T23:42:53Z",
+  "duration": 16.2,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
+  "added_at": "2026-12-30T06:26:15Z",
+  "stored": false,
+  "transcript": "What? Session. You are charged. You are charged. We were going to pay you with this list. Soak you out. Suck you out. We got to. Suck you out. We got to. Lacey's fat. Keep going. We got to. Lacey's fat. Yeah yeah yeah yeah.",
+  "score": 2,
+  "reason": "Transcript reads like a poker/gambling session ('suck you out', 'pay you', 'session'), which hits the gambling rule, and the clip has no clear payoff or context for the title's teacher callout.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "none identifiable from transcript; the Twitch title describes a teacher callout that does not appear in the transcript",
+  "title": "bro as soon as the teacher calls him out",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "GAMBLING: possible poker/betting content, verify before any reuse",
+   "MISLEADING: Twitch title about a teacher callout is not supported by transcript",
+   "NO PAYOFF: fragmented speech with no clear beat, game unknown",
+   "Body-shaming remark ('Lacey's fat') present, avoid clipping it"
+  ],
+  "cut": [
+   0.0,
+   16.2
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.3,
+   "transcribe": 7.5,
+   "claude": 4.4
+  }
  }
 ]
