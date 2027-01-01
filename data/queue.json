@@ -85,85 +85,6 @@
   }
  },
  {
-  "id": "PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Just Chatting",
-  "twitch_title": "Kai reacts to Emily as a Tone ambassador",
-  "views": 2192,
-  "created_at": "2026-12-01T01:27:23Z",
-  "duration": 20.4,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
-  "added_at": "2026-12-01T22:39:31Z",
-  "stored": false,
-  "transcript": "W tone ambassador We might make Emily an ambassador. I would love to be a bastard. I would love to be a bastard. I would love to be a bastard. Ready when you are Okay, we have tone island breeze here. Let's give it a sniff. Oh wait",
-  "score": 4,
-  "reason": "No clear payoff: it's a sponsor-style ambassador/product bit that cuts off at 'Oh wait' and needs more than 5s of context.",
-  "hook": "Kai's Tone ambassador bit goes sideways",
-  "archetype": "cold weirdness",
-  "payoff": "Unresolved: the streamer cuts off at 'Oh wait' with no reveal or reaction landing.",
-  "title": "KaiCenat reacts to Emily as Tone ambassador",
-  "caption": "Kai wants Emily as a Tone ambassador, then 'Oh wait'... what happened next? Drop your take 👇 🎥 @kaicenat",
-  "hashtags": [
-   "#KaiCenat",
-   "#JustChatting"
-  ],
-  "risks": [
-   "No clear payoff in the transcript; the moment may be a sponsored product segment (check for ad disclosure or brand rules)",
-   "Repeated 'bastard' line may read as profanity or be taken out of context",
-   "Cannot see video; the reaction after 'Oh wait' may carry the payoff, so re-check the full VOD before publishing"
-  ],
-  "cut": [
-   3.7,
-   20.4
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 1.5,
-   "transcribe": 3.3,
-   "claude": 6.0
-  }
- },
- {
-  "id": "HorribleGrotesqueZebraKappa-YHvNVtFYgmzIK9WR",
-  "streamer": "KaiCenat",
-  "login": "kaicenat",
-  "game": "Just Chatting",
-  "twitch_title": "fireee",
-  "views": 443,
-  "created_at": "2026-12-01T01:20:23Z",
-  "duration": 30,
-  "source_url": "https://www.twitch.tv/kaicenat/clip/HorribleGrotesqueZebraKappa-YHvNVtFYgmzIK9WR",
-  "added_at": "2026-12-01T22:39:42Z",
-  "stored": false,
-  "transcript": "Yo, I might smack the shit out of Asian instead. I might smack Asian instead. But okay, listen, okay, listen. Look at the hairline. It's very crispy right now. There's no way I jump in the pool. And I apologize, but I give you a freestyle. Time for link to the got the red on. Matter of fact, I'ma get my fucking red on. Hold on, coming in the fucking reddit. Matter of fact, let me get the fucking shredded. Got the gym in the backpack, looking like a reddit. Hold on, okay.",
-  "score": 3,
-  "reason": "No clear payoff or context in the 30s, and the opening line 'smack Asian' is an ethnic-targeted phrase that risks a hateful-moment flag.",
-  "hook": "",
-  "archetype": "",
-  "payoff": "none identifiable from transcript",
-  "title": "fireee",
-  "caption": "",
-  "hashtags": [],
-  "risks": [
-   "Opening line 'smack the shit out of Asian' may read as hateful or violent toward an ethnic group; needs human review even if context is benign",
-   "Transcript is fragmented and unclear; no visible payoff, the rest is hairline and gym banter needing context over 5s",
-   "Just Chatting content with no clear game moment; cannot verify from transcript alone"
-  ],
-  "cut": [
-   0.0,
-   5.0
-  ],
-  "qc_rounds": 0,
-  "status": "filtered",
-  "timings": {
-   "download": 0.9,
-   "transcribe": 4.2,
-   "claude": 3.7
-  }
- },
- {
   "id": "VivaciousHealthyYogurtThunBeast-XXdJaXgsmWn1zRnH",
   "streamer": "KaiCenat",
   "login": "kaicenat",
@@ -3819,6 +3740,44 @@
    "download": 1.3,
    "transcribe": 7.5,
    "claude": 4.4
+  }
+ },
+ {
+  "id": "SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "Movie Night",
+  "twitch_title": "kai's shield card exposed his height",
+  "views": 428,
+  "created_at": "2026-12-31T13:53:32Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
+  "added_at": "2027-01-01T01:24:43Z",
+  "stored": false,
+  "transcript": "Good team. Oh my gosh. I'm on the team. Oh Haroya Haroya Haroya Wait, yeah, Haron. Wait, Haron. Haroya Yeah Yeah That's a good pick to you. I'm on the team. Yeah, I'm on the team Damn That is lit. Hey, did you see that? Wait, five four",
+  "score": 4,
+  "reason": "No clear payoff or stakes; fragmented transcript (repeated 'Haroya', team-pick chatter) needs more than 5s of context to make sense, and the height reveal is not clearly audible in the text.",
+  "hook": "",
+  "archetype": "",
+  "payoff": "Possible height reveal ('five four') after 'did you see that?', but unclear from transcript alone.",
+  "title": "kai's shield card exposed his height",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript too fragmented to confirm the payoff; unsure without video",
+   "Movie Night is a party-style game with team picks; confirm no licensed film clips or watch-party framing are shown on screen",
+   "Clip title implies a shield card height reveal that the transcript does not clearly support"
+  ],
+  "cut": [
+   47.3,
+   52.4
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.7,
+   "transcribe": 4.3,
+   "claude": 4.2
   }
  }
 ]
