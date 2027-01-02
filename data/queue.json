@@ -3623,5 +3623,43 @@
    "transcribe": 4.3,
    "claude": 4.2
   }
+ },
+ {
+  "id": "AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR",
+  "streamer": "KaiCenat",
+  "login": "kaicenat",
+  "game": "",
+  "twitch_title": "w ray",
+  "views": 535,
+  "created_at": "2027-01-01T06:53:12Z",
+  "duration": 60,
+  "source_url": "https://www.twitch.tv/kaicenat/clip/AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR",
+  "added_at": "2027-01-02T06:13:30Z",
+  "stored": false,
+  "transcript": "Hey, are you so fly again? Can you got that? For me? It's a fool. You hungry? I'm hungry, bro. This is yours, bro. They tell me to bring it. I didn't bring it. Yeah. How you been, bro? I love you, bro. I love you too, bro. I miss you so much. I miss you too, bro. Look at you all. Help me, bro. What happened? Everybody cheap me like shit. I guess my eyes today, bro. I want it, bro. I want to do it to you, bro. My bro, bro. I want to do it to forget. I feel like I haven't seen a long time. One las",
+  "score": 2,
+  "reason": "Idle conversational chat with no clear payoff or escalation; the transcript is garbled and the game is unknown.",
+  "hook": "",
+  "archetype": "none",
+  "payoff": "None identifiable; the stretch is mostly talk about Japan and South Korea with no visible action or punchline.",
+  "title": "w ray",
+  "caption": "",
+  "hashtags": [],
+  "risks": [
+   "Transcript is largely garbled, so the moment could not be verified from speech alone.",
+   "Game is unknown, so the clip cannot be matched to campaign or game context.",
+   "Possible nothing-happens segment; judged from transcript only, not video."
+  ],
+  "cut": [
+   0.0,
+   5.0
+  ],
+  "qc_rounds": 0,
+  "status": "filtered",
+  "timings": {
+   "download": 1.4,
+   "transcribe": 18.8,
+   "claude": 4.0
+  }
  }
 ]
